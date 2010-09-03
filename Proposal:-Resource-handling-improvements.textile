@@ -12,7 +12,7 @@ We may be able to make Grails remove a lot of this pain.
 
 h2. Basic proposals:
 
-* GSP Pages should not care *where* a resource comes from, only what resource modules they need "e.g. jQuery"
+* GSP Pages should not care *where* a resource comes from, only what resource modules they need e.g. jQuery
 
 * Grails to provide new/upgraded g:resource tags that create "resource dependencies" that are resolved smartly by grails
 
