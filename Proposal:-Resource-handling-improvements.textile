@@ -26,6 +26,7 @@ h2. Basic proposals:
 
 * Provide a uniform way to include resources (as minified or not) during development. Currently all plugins implement this in their own ways, and you cannot turn it on and off with one var in Config.
 
+
 h2. Some specific current issues: 
 
 1. Many plugins have added different tags for rendering <link> and similar, due to this missing in Grails core. See "GRAILS-4499":http://jira.codehaus.org/browse/GRAILS-4499
@@ -37,6 +38,9 @@ h2. Some specific current issues:
 4. Transitive dependencies on resources e.g. jQuery 1.4 can partly be tackled by using the "plugin for JS libs with same version" pattern that is starting to be used. However this does not solve the problem fully as it relies on all plugins in an app to be written (updated) to work this way. Some will always lag and the result is duplicate resources and slow page loads / piecemeal apps. 
 
 5. There is no way to get a report of resource dependencies that your app has. e.g. what is the list of CSS, JS and image files required (across Grails plugins)? 
+
+!https://public.me.com/ix/wangjammer5/Pictures/grails/resources-proposal1.png!
+!https://public.me.com/ix/wangjammer5/Pictures/grails/resources-proposal2.png!
 
 h2. Suggestions for solution - new resource tag with dependency info
 
