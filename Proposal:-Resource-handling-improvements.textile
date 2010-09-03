@@ -30,9 +30,11 @@ h2. Some specific current issues:
 
 2. Plugins like ui-performance require a user to change the tags they use for all image, css, js links. This is onerous and plugin-specific.
 
-3. Transitive dependencies on resources e.g. jQuery 1.4 can partly be tackled by using the "plugin for JS libs with same version" pattern that is starting to be used. However this does not solve the problem fully as it relies on all plugins in an app to be written (updated) to work this way. Some will always lag and the result is duplicate resources and slow page loads / piecemeal apps. 
+3. Plugins that want to take advantage of something like ui-performance have to be explicitly coded to do so, even when they are just pulling in resources. However requiring the user to use ui-performance just to use another dependency e.g. jQuery plugin, is not attractive.
 
-4. There is no way to get a report of resource dependencies that your app has. e.g. what is the list of CSS, JS and image files required (across Grails plugins)? 
+4. Transitive dependencies on resources e.g. jQuery 1.4 can partly be tackled by using the "plugin for JS libs with same version" pattern that is starting to be used. However this does not solve the problem fully as it relies on all plugins in an app to be written (updated) to work this way. Some will always lag and the result is duplicate resources and slow page loads / piecemeal apps. 
+
+5. There is no way to get a report of resource dependencies that your app has. e.g. what is the list of CSS, JS and image files required (across Grails plugins)? 
 
 h2. Suggestions for solution - new resource tag with dependency info
 
