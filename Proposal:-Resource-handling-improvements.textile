@@ -57,9 +57,11 @@ The DSLs/mechanisms for specifying resource groupings etc are not important at t
 
 - Grails could fail-fast at runtime if a non-provided resource is requested 
 
-- Grails can prevent plugins, GSP fragments etc from re-including resources that are already present (ugly, and still requires cache hit in browser)
+- Grails can prevent plugins, GSP fragments etc from re-including resources that are already present (ugly, and still requires cache hit in browser). This is also part of multi-resource-in-one-file bundling mechanisms (e.g. the way ui-performance bundles files up).
 
 - You can get reports (because of the DSL) of what resources are provided in your app, by the various plugins (important for being able to bundle them up / decide on minifying etc)
+
+By having a uniform interface for declaring resource dependencies in a page, plugins like ui-performance would be able (with hooks) to modify the returned URLs.
 
 h2. Suggestion for pushing page-specific JS code out into cacheable JS files - E.S.P.
 
