@@ -14,7 +14,7 @@ Grails scaffolding could use a modular, convention-driven way to render a form f
 
 ### Extensibility by plugins
 
-A good example is the _Joda-Time_ plugin being able to register default input rendering for the types it supports which gets picked up so that `<bean:field bean="${domainInstance}" property="jodaLocalDateProperty"/> renders the correct input with the same surrounding markup in terms of labels, mandatory indicators, etc. as any other field. Again it should be possible for a user to override how this is done.
+A good example is the _Joda-Time_ plugin being able to register default input rendering for the types it supports which gets picked up so that `<bean:field bean="${domainInstance}" property="jodaLocalDateProperty"/>` renders the correct input with the same surrounding markup in terms of labels, mandatory indicators, etc. as any other field. Again it should be possible for a user to override how this is done.
 
 ### Embedded properties
 
