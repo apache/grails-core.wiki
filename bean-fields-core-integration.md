@@ -19,3 +19,11 @@ A good example is the _Joda-Time_ plugin being able to register default input re
 ### Embedded properties
 
 Currently these are not handled by scaffolding and it's problematic to do so within the limitations of `renderEditor.template`. It would be useful to have recursive rendering so that the properties of embedded types could be grouped inside a `fieldset` for example.
+
+### HTML5 constraints
+
+The _bean-fields_ plugin currently adds mandatory indicators but with HTML5 we can mark fields up with the `required` boolean attribute. Also there are other constraint-type attributes such as `pattern`, `min`, `max` and `range` that could be automatically rendered on inputs where appropriate. This implies we probably need access to the `ConstrainedProperty` instance inside the templates and a standard way of converting that to HTML attributes.
+
+### Mandatory indicators
+
+_bean-fields_ allows for adding a mandatory indicator but it can be a bit inflexible if you want to do something like adding a class to the surrounding `div` element and using CSS content generation to apply the indicator. Supporting this kind of flexibility is essential. CSS can also use the `:required` and `:optional` pseudo-classes in current browsers so hardcoding asterisk characters in the markup is increasingly non-optimal.
