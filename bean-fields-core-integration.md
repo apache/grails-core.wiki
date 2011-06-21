@@ -34,3 +34,12 @@ _bean-fields_ allows for adding a mandatory indicator but it can be a bit inflex
 * Input templates need to be overrideable by class/property or by property type. e.g. if I want the `name` field on my `Person` domain class to use a different type of input to the default for a String I can. Specifying templates by property type would mean plugins can easily extend the rendering, e.g. Joda-time can just register a bunch of templates for the `org.joda.time.*` types and they will just work. Config like `grails.inputs.com.myapp.Book.author = "templatename"` or Config like `grails.inputs.java.lang.String = "templatename"` (might be ambiguity there)? I know Marc isn't keen on using templates here but I'm not sure how else we can allow for extensibility by plugins. Any suggestions welcome.
 * Field templates need to be overrideable by class/property. I can see edge cases for overriding by property type but I think it would be pretty unusual. Config like `grails.fields.com.myapp.Book.author = "templatename"`?
 * Preferably the exact same set of attributes should be passed to both 'levels' of template.
+
+# Goals 
+
+* Application and plugins can render fields for bean properties with simple tags that include Label and per-field errors
+* The markup surrounding the fields must be configurable by the application and plugin developer, preferably with scope for overriding by the application developer i.e. to make GSPs from plugins visually and markup coherent with their own templates
+* The functionality should be based around decorating the "field" markup and providing the smarts for property-related attributes, error display etc.
+* It should be possible to render all the fields for a given bean type using a GSP fragment located explicitly or by convention (depending on user's need)
+* All smart property-related behaviour to be overridable by the tag invocation using attributes e.g. override/suppress auto-generated "id", "name", "isRequired", "requiredIndicator", "errorClass", "value", and option lists for selects and so on.
+* Mechanism for plugins to provide default field renderings (to be decorated) for specific property types - hooking into the "smart field selection" logic
