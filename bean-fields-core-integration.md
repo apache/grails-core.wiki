@@ -39,7 +39,7 @@ _bean-fields_ allows for adding a mandatory indicator but it can be a bit inflex
 
 * Application and plugins can render fields for bean properties with simple tags that include Label and per-field errors
 * The markup surrounding the fields must be configurable by the application and plugin developer, preferably with scope for overriding by the application developer i.e. to make GSPs from plugins visually and markup coherent with their own templates
-* The functionality should be based around decorating the "field" markup and providing the smarts for property-related attributes, error display etc.
+* The functionality should be based around decorating the "field" markup and providing the smarts for property and constrain-related attributes, error display etc.
 * It should be possible to render all the fields for a given bean type using a GSP fragment located explicitly or by convention (depending on user's need)
 * All smart property-related behaviour to be overridable by the tag invocation using attributes e.g. override/suppress auto-generated "id", "name", "isRequired", "requiredIndicator", "errorClass", "value", and option lists for selects and so on.
 * Mechanism for plugins to provide default field renderings (to be decorated) for specific property types - hooking into the "smart field selection" logic
