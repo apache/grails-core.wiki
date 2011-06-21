@@ -27,3 +27,10 @@ The _bean-fields_ plugin currently adds mandatory indicators but with HTML5 we c
 ### Mandatory indicators
 
 _bean-fields_ allows for adding a mandatory indicator but it can be a bit inflexible if you want to do something like adding a class to the surrounding `div` element and using CSS content generation to apply the indicator. Supporting this kind of flexibility is essential. CSS can also use the `:required` and `:optional` pseudo-classes in current browsers so hardcoding asterisk characters in the markup is increasingly non-optimal.
+
+## Thoughts on implementation
+
+* Can we use 2 levels of template, one to render the input itself and one to render the whole field (i.e. including surrounding markup)? The latter would be passed the output of the former much as `g:radioGroup` passes the rendered radio button to the tag body.
+* Input templates need to be overrideable by class/property or by property type. e.g. if I want the `name` field on my `Person` domain class to use a different type of input to the default for a String I can. Specifying templates by property type would mean plugins can easily extend the rendering, e.g. Joda-time can just register a bunch of templates for the `org.joda.time.*` types and they will just work. Config like `grails.inputs.com.myapp.Book.author = "templatename"` or Config like `grails.inputs.java.lang.String = "templatename"` (might be ambiguity there)? I know Marc isn't keen on using templates here but I'm not sure how else we can allow for extensibility by plugins. Any suggestions welcome.
+* Field templates need to be overrideable by class/property. I can see edge cases for overriding by property type but I think it would be pretty unusual. Config like `grails.fields.com.myapp.Book.author = "templatename"`?
+* Preferably the exact same set of attributes should be passed to both 'levels' of template.
