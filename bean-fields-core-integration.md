@@ -37,7 +37,7 @@ _bean-fields_ allows for adding a mandatory indicator but it can be a bit inflex
 
 ### Template resolution
 
-I spiked the resolution of templates following discussions with Marc. See code [here][https://github.com/grails/grails-core/blob/221c15290d845235643d2808e88f28d65693ea2c/grails-plugin-gsp/src/main/groovy/org/codehaus/groovy/grails/plugins/web/taglib/ScaffoldingTagLib.groovy#L25]. Code needs refactoring so that some of the internal stuff done by `GroovyPagesTemplateEngine` and `RenderTagLib` is accessible as right now I'm essentially doing template resolution twice.
+I spiked the resolution of templates following discussions with Marc. See code [here](https://github.com/grails/grails-core/blob/221c15290d845235643d2808e88f28d65693ea2c/grails-plugin-gsp/src/main/groovy/org/codehaus/groovy/grails/plugins/web/taglib/ScaffoldingTagLib.groovy#L25). Code needs refactoring so that some of the internal stuff done by `GroovyPagesTemplateEngine` and `RenderTagLib` is accessible as right now I'm essentially doing template resolution twice.
 
 ## Goals 
 
