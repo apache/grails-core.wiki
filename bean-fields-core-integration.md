@@ -57,6 +57,7 @@ The tag needs to accept the following parameters:
 * `label`: label text that overrides the default
 * `labelKey`: i18n key for label text that overrides the default
 * `value`: an override for the actual bean property value
+* `default`: a default value that is used if the actual property value is `null`
 
 The following parameters should be passed to the top-level template:
 
@@ -65,3 +66,4 @@ The following parameters should be passed to the top-level template:
 * `value`: the raw value of the property on the bean
 * `constraints`: the `ConstrainedProperty` instance
 * `label`: the label text resolved from the message source by convention
+* `errors`: a `Collection<String>` of error messages (pre-resolved)
