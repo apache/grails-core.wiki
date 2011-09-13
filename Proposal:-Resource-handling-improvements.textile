@@ -1,5 +1,6 @@
 h1. Proposal for resource mechanism changes in Grails
 
+bq. Note that this has now become the "Resources plugin":http://grails.org/plugin/resources
 
 As the plugin ecosystem is maturing, dependencies on external resources (JS, CSS, images etc) are becoming more of an issue.
 
