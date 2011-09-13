@@ -3,5 +3,5 @@ Welcome to the core Grails wiki.
 Long term features/changes
 --------------------------
 
-* [GSP encoding][DefaultCodecs]
-* [Web descriptor generation][GenerateWebDescriptor]
+* [GSP encoding](Default Codecs)
+* [Web descriptor generation](Generate Web Descriptor)
