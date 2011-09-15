@@ -25,4 +25,4 @@ These items work together to create a coherent environment:
 1. Add some smarts to throw exception if same codec is applied multiple times (without specifying an override for this behaviour). i.e. attach applied codec names as a Set to the stream char buffers or similar
 1. `<g:render>` and similar tags would need to set default codec to HTML again when including another GSP, pushing whatever was default onto a stack
 1. Change `<% ... %>` and `<%= ... %>` to apply current default codec, as currently this is a little known security hole. Possible breaking change, but are people really using these with pre-escaped HTML right now?
-1. Add support for an optional encodeAs attribute to all tags automatically, such that the result will be encoded with that codec if specified i.e. `var s = ${g.createLink(...., encodeAs:'JavaScript')}`
+1. Add support for an optional `encodeAs` attribute to all tags automatically, such that the result will be encoded with that codec if specified i.e. `var s = ${g.createLink(...., encodeAs:'JavaScript')}`
