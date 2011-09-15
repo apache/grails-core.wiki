@@ -9,11 +9,13 @@ The problems can be expressed as the following:
 * Out of the box, apps and plugins should be immune to such XSS attacks, unless the developers explicitly take action to change the default behaviour.
 * There is a risk of double-encoding of data when the developer is not aware of encodings already applied.
 * Plugins cannot have their pages break because the app developer changes default codec setting. Currently they do.
-* Contextual information that is available is not currently being used (i.e. inside g:javascript defaulting to HTML codec is pretty stupid)
+* Ideally the user should never need to explicitly think about codecs or calling them except in rare situations. Normally we have all the contextual information we need  (i.e. inside g:javascript defaulting to HTML codec is pretty stupid)
 
 # Suggestions
 
 ## Solution 1
+
+These items work together to create a coherent environment:
 
 1. Deprecate the existing global default codec in favour of smart context-sensitive default codecs and explicit page directive
 1. Add mechanisms to switch the current default codec in use
