@@ -10,6 +10,7 @@ The problems can be expressed as the following:
 * There is a risk of double-encoding of data when the developer is not aware of encodings already applied.
 * Plugins cannot have their pages break because the app developer changes default codec setting. Currently they do.
 * Ideally the user should never need to explicitly think about codecs or calling them except in rare situations. Normally we have all the contextual information we need  (i.e. inside g:javascript defaulting to HTML codec is pretty stupid)
+* Behaviour is inconsistent. <% ... %> and <%= ... %> do not apply default codec. ${g.xxx([:])} does apply codec. <g:xxx/> does not apply codec.
 
 # Suggestions
 
