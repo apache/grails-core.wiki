@@ -26,3 +26,8 @@ These items work together to create a coherent environment:
 1. `<g:render>` and similar tags would need to set default codec to HTML again when including another GSP, pushing whatever was default onto a stack
 1. Change `<% ... %>` and `<%= ... %>` to apply current default codec, as currently this is a little known security hole. Possible breaking change, but are people really using these with pre-escaped HTML right now?
 1. Add support for an optional `encodeAs` attribute to all tags automatically, such that the result will be encoded with that codec if specified i.e. `var s = ${g.createLink(...., encodeAs:'JavaScript')}`
+
+The rationale for the above is the simplicity and removal of confusion:
+1. All GSPs in app or plugins default to HTML codec unless developer does something to change that using directive/tag
+1. All outputs of expressions/inline code apply the current default codec
+1. Tags are responsible for the correct encoding of their output, unless specified in `encodeAs=` attribute
