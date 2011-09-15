@@ -15,11 +15,11 @@ The problems can be expressed as the following:
 
 ## Solution 1
 
-1 Deprecate the existing global default codec in favour of smart context-sensitive default codecs and explicit page directive
-1 Add mechanisms to switch the current default codec in use
-1 Add some smarts to throw exception if same codec is applied multiple times (without specifying an override for this behaviour). i.e. attach applied codec names as a Set to the stream char buffers or similar
-1 GSPs always default to HTML codec. The page defaultCodec directive can be used to alter this.
-1 Add a function/tag to switch the current default codec - effectively pushing and popping a default codec stack
-1 Use this function/tag in core tags like g:javascript and r:script to automatically set an appropriate codec
-1 g:render and similar tags would need to set default codec to HTML again when including another GSP, pushing whatever was default onto a stack
-1 Change <% ... %> and <%= ... %> to apply current default codec, as currently this is a little known security hole. Possible breaking change, but are people really using these with pre-escaped HTML right now?
+1. Deprecate the existing global default codec in favour of smart context-sensitive default codecs and explicit page directive
+1. Add mechanisms to switch the current default codec in use
+1. Add some smarts to throw exception if same codec is applied multiple times (without specifying an override for this behaviour). i.e. attach applied codec names as a Set to the stream char buffers or similar
+1. GSPs always default to HTML codec. The page defaultCodec directive can be used to alter this.
+1. Add a function/tag to switch the current default codec - effectively pushing and popping a default codec stack
+1. Use this function/tag in core tags like g:javascript and r:script to automatically set an appropriate codec
+1. g:render and similar tags would need to set default codec to HTML again when including another GSP, pushing whatever was default onto a stack
+1. Change <% ... %> and <%= ... %> to apply current default codec, as currently this is a little known security hole. Possible breaking change, but are people really using these with pre-escaped HTML right now?
