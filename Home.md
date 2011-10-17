@@ -5,6 +5,8 @@ Long term features/changes
 
 * [GSP encoding](wiki/Default-Codecs)
 * [GSP variables](wiki/GSP-Variables)
+* [Plugin-provided URL mappings](wiki/Overriding-Url-Mappings)
 * [Web descriptor generation](wiki/Generate-Web-Descriptor)
 * [Clustered hosting and Cloud infrastructure](wiki/Clustered-hosting---cloud-infrastructure)
+* [Signing plugins ](wiki/Plugin-authenticity)
 * [Bean fields](wiki/bean-fields-core-integration)
