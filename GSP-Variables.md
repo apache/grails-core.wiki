@@ -8,4 +8,4 @@ Solutions
 
 1. Add an alternative mechanism for invoking tags as methods that doesn't add the custom namespaces to the page scope. For example, we could require all custom tags to be invoked with a `g.` prefix: `g.bean.field(...)`.
 
-2. Erm...can't think of an alternative.
+2. Page scope of GSPs is 'polluted' here: [GroovyPage.java, Line 302](https://github.com/grails/grails-core/blob/master/grails-web/src/main/groovy/org/codehaus/groovy/grails/web/pages/GroovyPage.java#L302) . We could replace the caching with a solution that doesn't use the page scope. 
