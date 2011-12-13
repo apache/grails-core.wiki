@@ -1,0 +1,16 @@
+This is a cheat-sheet for the things that need to be updated when changing versions.
+
+## Grails
+* build.gradle
+* build.properties
+* grails-test-suite-uber/src/test/groovy/grails/util/GrailsUtilTests.java
+
+## Spring Framework
+* build.gradle
+* build.properties
+* dependencies.txt
+* grails-bootstrap/src/main/groovy/org/codehaus/groovy/grails/resolve/GrailsCoreDependencies.java
+
+## Default Plugins (Resources, JQuery, etc.)
+* gradle/assemble.gradle
+* grails-resources/src/grails/grails-app/conf/BuildConfig.groovy
