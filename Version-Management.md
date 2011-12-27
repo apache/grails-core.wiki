@@ -15,6 +15,12 @@ This is a cheat-sheet for the things that need to be updated when changing versi
 * gradle/assemble.gradle
 * grails-resources/src/grails/grails-app/conf/BuildConfig.groovy
 
+## Groovy
+* build.gradle
+* build.properties
+* dependencies.txt
+* grails-bootstrap/src/main/groovy/org/codehaus/groovy/grails/resolve/GrailsCoreDependencies.java
+
 ## Gradle
 * build.gradle
 * gradle/wrapper/gradle-wrapper.properties
