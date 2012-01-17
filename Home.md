@@ -10,3 +10,4 @@ Long term features/changes
 * [Clustered hosting and Cloud infrastructure](wiki/Clustered-hosting---cloud-infrastructure)
 * [Signing plugins ](wiki/Plugin-authenticity)
 * [Bean fields](wiki/bean-fields-core-integration)
+* [Artifactory Plugin Central Migration](wiki/artifactory-migration)
