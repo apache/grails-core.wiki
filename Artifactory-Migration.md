@@ -28,7 +28,9 @@ All versions of Grails since 1.1 use http://plugins.grails.org as the root of th
 
 Older versions of Grails contain the "release-plugin" script which is hard coded to publish to SVN. Newer versions of Grails (since 2.0) use the [release plugin](http://grails.org/plugin/release).
 
-Older versions of Grails will be required to install the release plugin to continue publishing plugins, whilst newer versions of Grails will simply have to update to the latest version of the release plugin, which will be update to publish to Artifactory by default (although still support publishing to SVN repositories).
+Users of older versions of Grails will have to install the Release plugin to continue publishing plugins, whilst everyone else will simply have to update to the latest version of the Release plugin. The new version will publish to our Artifactory repository by default, although it will retain support for publishing to Subversion repositories as well.
+
+This process will be quite disruptive for plugin authors, so we have to make sure that as many as possible are prepared when the changeover happens. We should have a minimum 2 months lead time during which we send emails, tweet, etc. about the impending change. We could also have a message displayed on the plugin portal pages explaining the same. This is all necessary because when the changeover occurs, plugin authors won't get any helpful messages about why they can't publish plugins any more.
 
 ### The Master Plugin List
 
@@ -40,9 +42,11 @@ Since this will not be supported or generated in the Artifactory repository this
 
 Currently there is well over a gigabyte of plugins published to SVN at http://plugins.grails.org.
 
-A sync job will be setup to do a one time sync from this URL to the Artifactory repository, after which the SVN repository will be made read-only.
+A sync job will be set up to do a one time sync from this URL to the Artifactory repository, after which the SVN repository will be made read-only.
 
 Artifactory has the capability to remove duplicate files and store only the necessary artifacts.
+
+Of course, making the Subversion repository read-only will mean that plugin authors will no longer be able to use the repository for hosting their source code. We will have to create migration guides for moving plugin sources to the main alternative providers: GitHub, Google Code and any others that developers use. A couple of generic git and svn migration guides would be useful as well.
 
 ### Authentication / SSO
 
