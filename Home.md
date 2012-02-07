@@ -11,3 +11,4 @@ Long term features/changes
 * [Signing plugins ](wiki/Plugin-authenticity)
 * [Bean fields](wiki/bean-fields-core-integration)
 * [Artifactory Plugin Central Migration](wiki/artifactory-migration)
+* [Cache Plugin](wiki/cache-plugin)
