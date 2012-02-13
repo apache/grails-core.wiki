@@ -18,4 +18,8 @@ The plugin should provide a DSL for configuring caches.  The DSL should be const
 
 There will be a core cache plugin and then separate plugins which support specific implementations (grails-cache, grails-cache-gemfire, grails-cache-ehcache, etc...).  We need to make a decision about the default implementation that will be supported by the main grails-cache plugin.  Some reasonable options are for the main plugin to use an LRU Map or ehcache.
 
+## Dashboard / Admin Support
+
+A plugin or set of plugins should be developed to provide dashboard and administration capabilities.  This might include a browser dashboard which displays cache statistics and allows the manipulation of caches.  This might also include some sort of interface (REST and/or other) that supports some of that same functionality from scripts or desktop applications.
+
 
