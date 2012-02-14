@@ -25,3 +25,5 @@ This is a cheat-sheet for the things that need to be updated when changing versi
 * build.gradle
 * gradle/wrapper/gradle-wrapper.properties
 * gradle/wrapper/gradle-wrapper.jar
+
+*This is not quite accurate because of the way Grails creates an Ivy repo. There are additional updates needed to upgrade Gradle for Grails. Someday, hopefully it will be as simple as changing these three artifacts.*
