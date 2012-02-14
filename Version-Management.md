@@ -24,3 +24,4 @@ This is a cheat-sheet for the things that need to be updated when changing versi
 ## Gradle
 * build.gradle
 * gradle/wrapper/gradle-wrapper.properties
+* gradle/wrapper/gradle-wrapper.jar
