@@ -20,7 +20,7 @@ Methods that support a controller name in the form of a named argument should su
 
 ## Services
 
-Instances of Service artifacts are automatically added to the spring application context.  The bean name is derived from the class name so an instance of `com.demo.admin.UserService` is added to the application context with the bean name `userService`.  For services provided by a plugin then bean name may be prefixed with a camel case version of the plugin name.  For example, if the `spring-security` plugin provides `com.demo.admin.UserService` then the bean name would be `springSecurityUserService`.  It may be beneficial to alias the bean to `userService` if and only if there is no other `UserService` service anywhere in the application.
+Instances of service artifacts are automatically added to the spring application context.  The bean name is derived from the class name so an instance of `com.demo.admin.UserService` is added to the application context with the bean name `userService`.  For services provided by a plugin then bean name may be prefixed with a camel case version of the plugin name.  For example, if the `spring-security` plugin provides `com.demo.admin.UserService` then the bean name would be `springSecurityUserService`.  It may be beneficial to alias the bean to `userService` if and only if there is no other `UserService` service anywhere in the application.  That alias would make this more of a non-breaking change as there shouldn't be applications out there now that have multiple services with the same name so the alias would be in place for all of those situations.
 
 ## Tag Libraries
 
