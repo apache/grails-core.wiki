@@ -34,4 +34,27 @@ It may be useful to allow this behavior to be disabled with something like `grai
 
 ## URL Mappings
 
-### TBD
+URL Mappings should have explicit support for mapping requests to controllers provided by plugins.  We may implement this with a new `plugin` token which may be used in mappings:
+
+
+    class UrlMappings {
+    
+    	static mappings = {
+            "/$plugin/$controller/$action" {
+    			constraints {
+    				// apply constraints here
+    			}
+            }
+            
+            "/secadmin/$controller/$action?" {
+                plugin = 'spring-security'
+    			constraints {
+    				// apply constraints here
+    			}
+            }
+            
+            "/sec/$controller/$action?"(plugin: 'spring-security')
+            
+            "/manageUsers"(controller: 'user', plugin: 'spring-security')
+    	}
+    }
