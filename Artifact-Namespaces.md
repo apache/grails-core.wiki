@@ -24,7 +24,7 @@ Instances of service artifacts are automatically added to the spring application
 
 ## Tag Libraries
 
-### TBD
+Tag Libraries already support a `namespace` property.  If that property is defined it should be respected.  We need to figure out if it makes sense to use the plugin name as a default namespace for tags that don't express a namespace and if so, should that be in addition to or instead of putting those tags in the `g` namespace.
 
 ## Domain Classes
 
