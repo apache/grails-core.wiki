@@ -58,3 +58,5 @@ URL Mappings should have explicit support for mapping requests to controllers pr
             "/manageUsers"(controller: 'user', plugin: 'spring-security')
     	}
     }
+
+This is a breaking change for any existing mappings that provide explicit support for a `plugin` request parameter in the mapping.  
