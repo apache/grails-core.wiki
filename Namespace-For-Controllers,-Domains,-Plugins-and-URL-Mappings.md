@@ -2,7 +2,7 @@ A limitation in Grails is the fact that certain artifacts must have unique names
 
 ### Admin User Controller
     // grails-app/controllers/com/demo/admin/UserController.groovy
-    package com.demo
+    package com.demo.admin
     
     class UserController {
         static namespace = 'admin'
