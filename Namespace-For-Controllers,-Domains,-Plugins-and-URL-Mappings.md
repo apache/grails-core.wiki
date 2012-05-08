@@ -1,1 +1,1 @@
-These notes have moved to [here](wiki/Artifact-Namespaces).
+These notes have moved to [here](Artifact-Namespaces).
