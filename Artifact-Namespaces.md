@@ -18,7 +18,7 @@ Instances of Service artifacts are automatically added to the spring application
 
 ## Domain Classes
 
-### TBD
+The default name of the table that domain classes are associated with is derived from the domain class name so a `com.demo.GuitarAmplifier` domain class is associated with a `GUITAR_AMPLIFIER` table.  The default table name could be prefixed with the plugin name.  For example, if the `music-equipment` plugin provides `com.demo.GuitarAmplifier`, the default table name could be `MUSIC_EQUIPMENT_GUITAR_AMPLIFIER`.
 
 ## URL Mappings
 
