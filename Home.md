@@ -3,6 +3,7 @@ Welcome to the core Grails wiki.
 Long term features/changes
 --------------------------
 
+* [Namespace Support For Controllers, Domains, Plugins, URL Mappings](wiki/Namespace-Controllers-Domains)
 * [GSP encoding](wiki/Default-Codecs)
 * [GSP variables](wiki/GSP-Variables)
 * [Plugin-provided URL mappings](wiki/Overriding-Url-Mappings)
