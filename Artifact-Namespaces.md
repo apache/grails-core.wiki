@@ -10,6 +10,14 @@ When referring to a controller from a tag like `g:link`, specifying a plugin nam
 
     <g:link controller="user" plugin="spring-security">Manage Users</g:link>
 
+Methods that support a controller name in the form of a named argument should support a plugin name.
+
+class DemoController {
+    def index() {
+        redirect controller: 'user', action: 'list', plugin: 'spring-security'
+    }
+}
+
 ## Services
 
 Instances of Service artifacts are automatically added to the spring application context.  The bean name is derived from the class name so an instance of `com.demo.admin.UserService` is added to the application context with the bean name `userService`.  For services provided by a plugin then bean name may be prefixed with a camel case version of the plugin name.  For example, if the `spring-security` plugin provides `com.demo.admin.UserService` then the bean name would be `springSecurityUserService`.  It may be beneficial to alias the bean to `userService` if and only if there is no other `UserService` service anywhere in the application.
