@@ -12,11 +12,11 @@ When referring to a controller from a tag like `g:link`, specifying a plugin nam
 
 Methods that support a controller name in the form of a named argument should support a plugin name.
 
-class DemoController {
-    def index() {
-        redirect controller: 'user', action: 'list', plugin: 'spring-security'
+    class DemoController {
+        def index() {
+            redirect controller: 'user', action: 'list', plugin: 'spring-security'
+        }
     }
-}
 
 ## Services
 
