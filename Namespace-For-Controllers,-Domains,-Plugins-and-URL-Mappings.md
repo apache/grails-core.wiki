@@ -54,6 +54,10 @@ URL                   | Controller
 /config/user          | com.demo.config.UserController
 /config/user/delete/4 | com.demo.config.UserController
 
+## Domain Classes
+
+### TBD
+
 ## Plugins
 
 Some technique will be provided at the application level to allow a plugin to be associated with a particular namespace, probably some syntax in BuildConfig.groovy.  This would mean that all namespace aware artifacts provided by the plugin which do not explicitly express their own namespace are treated as if they were defined in that namespace.  In general it will probably make sense for plugins to not express a namespace for their own artifacts and to leave that to the application.  If that turns out to be correct, maybe we shouldn't even allow plugin artifacts to express their own namespaces.
