@@ -2,6 +2,8 @@
 
 Up through Grails 2.1.x we have no good way of managing artifact conflicts.  Artifact conflicts include things like controllers or services with the same name in separate packages.  For example an application may not contain both `com.demo.UserController` and `com.demo.admin.UserController`.  Within an application this can be managed by simply naming them differently.  The bigger problem comes from using multiple plugins that provide artifacts with the same name.
 
+Below are proposed changed for Grails 2.2
+
 We should identify places where the plugin name may be used effectively as a namespace for artifacts.  All places where artifact names are used are candidates for attention.
 
 ## Controllers
