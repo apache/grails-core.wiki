@@ -7,7 +7,6 @@ This is a cheat-sheet for the things that need to be updated when changing versi
 
 ## Spring Framework
 * build.gradle
-* build.properties
 * dependencies.txt
 * grails-bootstrap/src/main/groovy/org/codehaus/groovy/grails/resolve/GrailsCoreDependencies.java
 
@@ -17,7 +16,6 @@ This is a cheat-sheet for the things that need to be updated when changing versi
 
 ## Groovy
 * build.gradle
-* build.properties
 * dependencies.txt
 * grails-bootstrap/src/main/groovy/org/codehaus/groovy/grails/resolve/GrailsCoreDependencies.java
 
