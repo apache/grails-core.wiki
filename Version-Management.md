@@ -13,6 +13,7 @@ This is a cheat-sheet for the things that need to be updated when changing versi
 ## Default Plugins (Resources, JQuery, etc.)
 * gradle/assemble.gradle
 * grails-resources/src/grails/grails-app/conf/BuildConfig.groovy
+* grails-resources/src/grails/templates/maven/app.pom
 
 ## Groovy
 * build.gradle
