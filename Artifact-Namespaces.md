@@ -16,7 +16,7 @@ Methods that support a controller name in the form of a named argument should su
 
     class DemoController {
         def index() {
-            redirect controller: 'user', action: 'list', plugin: 'spring-security'
+            redirect controller: 'user', action: 'list', plugin: 'springSecurity'
         }
     }
 
@@ -49,15 +49,15 @@ URL Mappings should have explicit support for mapping requests to controllers pr
             }
             
             "/secadmin/$controller/$action?" {
-                plugin = 'spring-security'
+                plugin = 'springSecurity'
     			constraints {
     				// apply constraints here
     			}
             }
             
-            "/sec/$controller/$action?"(plugin: 'spring-security')
+            "/sec/$controller/$action?"(plugin: 'springSecurity')
             
-            "/manageUsers"(controller: 'user', plugin: 'spring-security')
+            "/manageUsers"(controller: 'user', plugin: 'springSecurity')
     	}
     }
 
