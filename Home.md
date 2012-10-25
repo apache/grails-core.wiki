@@ -13,3 +13,4 @@ Long term features/changes
 * [Bean fields](wiki/bean-fields-core-integration)
 * [Artifactory Plugin Central Migration](wiki/artifactory-migration)
 * [Cache Plugin](wiki/cache-plugin)
+* [Data Binding](wiki/Data-Binding)
