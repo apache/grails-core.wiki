@@ -2,6 +2,12 @@
 
 Grails 2.3 will include a new and improved data binding mechanism to replace the current implementation.  This page is a placeholder for relevant discussion/planning.
 
+### High Level Goals For The New Data Binding System
+* Support A Super Set Of The Binding Capabilities Of The Current System
+* Be Performant
+* Provide Improved Flexibility And Configurability
+* Be A Simpler And Cleaner Implementation
+
 ### Some Relevant JIRAs
 * [GRAILS-6401](http://jira.grails.org/browse/GRAILS-6401)
 * [GRAILS-6480](http://jira.grails.org/browse/GRAILS-6480)
