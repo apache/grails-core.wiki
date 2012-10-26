@@ -19,4 +19,4 @@ Grails 2.3 will include a new and improved data binding mechanism to replace the
 * [GRAILS-9220](http://jira.grails.org/browse/GRAILS-9220)
 
 ### Wish List
-* ???
+* Data binding for domain objects with assignable ids. (Replacing of ID should work. Deletion of ID should return an error.)
