@@ -10,9 +10,11 @@ Grails 2.3 will include a new and improved data binding mechanism to replace the
 * Be A Simpler And Cleaner Implementation
 
 ### Some Relevant JIRAs
+* [GRAILS-5582](http://jira.grails.org/browse/GRAILS-5582)
 * [GRAILS-6401](http://jira.grails.org/browse/GRAILS-6401)
 * [GRAILS-6480](http://jira.grails.org/browse/GRAILS-6480)
 * [GRAILS-6547](http://jira.grails.org/browse/GRAILS-6547)
+* [GRAILS-8957](http://jira.grails.org/browse/GRAILS-8957)
 * [GRAILS-8991](http://jira.grails.org/browse/GRAILS-8991)
 * [GRAILS-9220](http://jira.grails.org/browse/GRAILS-9220)
 
