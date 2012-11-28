@@ -8,6 +8,8 @@ Grails 2.3 will include a new and improved data binding mechanism to replace the
 * Be Performant
 * Provide Improved Flexibility And Configurability
 * Be A Simpler And Cleaner Implementation
+* Native support for binding JSON and XML which does not require a Map intermediary
+* Binding event system
 
 ### Some Relevant JIRAs
 * [GRAILS-5582](http://jira.grails.org/browse/GRAILS-5582)
