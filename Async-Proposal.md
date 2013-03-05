@@ -1,12 +1,12 @@
-# GORM Async API
+## GORM Async API
 
-## Callbacks
+### Callbacks
 
     Book.list() { results ->
 
     }
 
-## Promises
+### Promises
 
     def promise1 = Book.async.list()
     def promise2 = Book.async.list()
@@ -22,7 +22,7 @@
     
     }
 
-## DetachedCriteria
+### DetachedCriteria
 
     def query1 = Book.where {
       title == "foo"
