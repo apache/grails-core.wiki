@@ -7,7 +7,6 @@ This is a cheat-sheet for the things that need to be updated when changing versi
 
 ## Spring Framework
 * build.gradle
-* grails-bootstrap/src/main/groovy/org/codehaus/groovy/grails/resolve/GrailsCoreDependencies.java
 
 ## Default Plugins (Resources, JQuery, etc.)
 * gradle/assemble.gradle
@@ -22,5 +21,12 @@ This is a cheat-sheet for the things that need to be updated when changing versi
 * build.gradle
 * gradle/wrapper/gradle-wrapper.properties
 * gradle/wrapper/gradle-wrapper.jar
+
+## Various Libraries
+* log4j
+** grails-plugin-log4j/build.gradle
+** grails-bootstrap/src/main/groovy/org/codehaus/groovy/grails/resolve/GrailsCoreDependencies.java
+* AspectJ
+** build.gradle
 
 *This is not quite accurate because of the way Grails creates an Ivy repo. There are additional updates needed to upgrade Gradle for Grails. Someday, hopefully it will be as simple as changing these three artifacts.*
