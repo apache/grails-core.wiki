@@ -22,6 +22,10 @@ This is a cheat-sheet for the things that need to be updated when changing versi
 * gradle/wrapper/gradle-wrapper.properties
 * gradle/wrapper/gradle-wrapper.jar
 
+## Grails Data Store
+* build.gradle
+* grails-bootstrap/src/main/groovy/org/codehaus/groovy/grails/resolve/GrailsCoreDependencies.java
+
 ## log4j
 * grails-plugin-log4j/build.gradle
 * grails-bootstrap/src/main/groovy/org/codehaus/groovy/grails/resolve/GrailsCoreDependencies.java
