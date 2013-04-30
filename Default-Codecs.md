@@ -34,3 +34,55 @@ The rationale for the above is the simplicity and removal of confusion:
 1. All GSPs in app or plugins default to HTML codec unless developer does something to change that using directive/tag
 1. All outputs of expressions/inline code apply the current default codec
 1. Tags are responsible for the correct encoding of their output, unless specified in `encodeAs=` attribute
+
+# Final Solution Proposed Documentation
+
+Grails provides a number of ways to prevent Cross Site Scripting (XSS) attacks, depending on your level of paranoia. It is recommended that you review the configuration of a newly created Grails application to garner an understanding of XSS prevention works in Grails.
+
+## Configuration
+
+GSP features the ability to automatically HTML encode GSP expressions, and as of Grails 2.3 this is the default configuration.  The default configuration (found in `Config.groovy`) for a newly created Grails application can be seen below:
+
+    grails {
+        views {
+            gsp {
+                encoding = 'UTF-8'
+                htmlcodec = 'xml' // use xml escaping instead of HTML4 escaping
+                codecs {
+                    expression = 'html' // escapes values inside ${}
+                    scriptlet = 'html' // escapes output from scriptlets in GSPs
+                    taglib = 'none' // escapes output from taglibs
+                    staticparts = 'none' // escapes output from static template parts
+                }
+            }
+            // escapes all not-encoded output at final stage of outputting
+            filteringCodecForContentType {
+                //'text/html' = 'html'
+            }
+        }
+    }
+
+GSP features several codecs that it uses when writing the page to the response. The codecs are configured in the `codecs` block and are described below:
+
+* `expression` - The expression code is used to encode any code found within ${..} expressions. The default for newly created application is `html` encoding.
+* `scriptlet` - Used for output from GSP scriplets (<% %>, <%= %> blocks). The default for newly created applications is `html` encoding
+* `taglib` - Used to encode output from GSP tag libraries. The default is `none` for new applications, as typically it is the responsibility of the tag author to define the encoding of a given tag and by specifying `none` Grails remains backwards compatible with older tag libraries.
+* `staticparts` - Used to encode the raw markup output by a GSP page. The default is `none`.
+
+## Forced Escaping 
+
+The default configuration for new applications is fine for most use cases, and backwards compatible with existing plugins and tag libraries. However, you can also make your application even more secure by configuring Grails to always encode all output at the end of a response. This is done using the `filteringCodecForContentType` configuration:
+
+    // escapes all not-encoded output at final stage of outputting
+    filteringCodecForContentType {
+       'text/html' = 'html'
+    }
+
+Note that, if activated, the `staticparts` codec typically needs to be set to `raw` so that static markup is not encoded:
+
+   codecs {
+       expression = 'html' // escapes values inside ${}
+       scriptlet = 'html' // escapes output from scriptlets in GSPs
+       taglib = 'none' // escapes output from taglibs
+       staticparts = 'raw' // escapes output from static template parts
+   }
