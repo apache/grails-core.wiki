@@ -127,12 +127,9 @@ If a tag specifies a default encoding that differs from your requirements you ca
 
 ## Default Encoding for All Output
 
-The default configuration for new applications is fine for most use cases, and backwards compatible with existing plugins and tag libraries. However, you can also make your application even more secure by configuring Grails to always encode all output at the end of a response. This is done using the `filteringCodecForContentType` configuration:
+The default configuration for new applications is fine for most use cases, and backwards compatible with existing plugins and tag libraries. However, you can also make your application even more secure by configuring Grails to always encode all output at the end of a response. This is done using the `filteringCodecForContentType` configuration in `Config.groovy`:
 
-    // escapes all not-encoded output at final stage of outputting
-    filteringCodecForContentType {
-       'text/html' = 'html'
-    }
+    grails.views.gsp.filteringCodecForContentType.'text/html' = 'html'
 
 Note that, if activated, the `staticparts` codec typically needs to be set to `raw` so that static markup is not encoded:
 
