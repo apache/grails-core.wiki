@@ -125,7 +125,7 @@ If a tag specifies a default encoding that differs from your requirements you ca
 
     <g:message code="foo.bar" encodeAs="JavaScript" />
 
-## Forced Encoding for All Output
+## Default Encoding for All Output
 
 The default configuration for new applications is fine for most use cases, and backwards compatible with existing plugins and tag libraries. However, you can also make your application even more secure by configuring Grails to always encode all output at the end of a response. This is done using the `filteringCodecForContentType` configuration:
 
