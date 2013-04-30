@@ -39,6 +39,8 @@ The rationale for the above is the simplicity and removal of confusion:
 
 Grails provides a number of ways to prevent Cross Site Scripting (XSS) attacks, depending on your level of paranoia. It is recommended that you review the configuration of a newly created Grails application to garner an understanding of XSS prevention works in Grails.
 
+Warning: Note that Grails provides a compelling set of tools to help you prevent the occurrence of XSS attacks, but it is still possible for an application developer to create vulnerable applications, often without realising. It is ultimately the developer's responsibility to review an application for vulnerabilities. 
+
 ## Configuration
 
 GSP features the ability to automatically HTML encode GSP expressions, and as of Grails 2.3 this is the default configuration.  The default configuration (found in `Config.groovy`) for a newly created Grails application can be seen below:
@@ -71,12 +73,41 @@ GSP features several codecs that it uses when writing the page to the response. 
 
 ## Double Encoding Prevention
 
+Versions of Grails prior to 2.3, included the ability to set the default codec to `html`, however enabling this setting sometimes provided problematic when using existing plugins due to encoding being applied twice (once by the `html` codec and then again if the plugin manually called `encodeAsHTML`).
+
+Grails 2.3 includes double encoding prevention so that when an expression is evaluated, it will not encode if the data has already been encoded (Example `${foo.encodeAsHTML()}`).
 
 ## Raw Output
 
-## Per Plugin Configuration
+If you are 100% sure that the value you wish to present on the page has not been received from user input, and you do not wish the value to be encoded then you can use the `raw` method:
 
-## Forced Escaping 
+    ${raw(book.title)}
+
+The 'raw' method is available in tag libraries, controllers and GSP pages.
+
+## Per Plugin Encoding
+
+Grails also features the ability to control the codecs used on a per plugin basis. For example if you have a plugin named `foo` installed, then placing the following configuration in your application's `Config.groovy` will disabling encoding for only the `foo` plugin
+
+    foo.grails.views.gsp.codecs.expression = "none"
+
+## Per Page Encoding
+
+You can also control the various codecs used to render a GSP page on a per page basis, using a page directive:
+
+    <%@ expressionCodec="none" %>
+
+## Per Tag Library Encoding
+
+Each tag library created has the opportunity to specify a default codec used to encode output from the tag library using the `defaultEncodeAs` property:
+
+    static defaultEncodeAs = 'html'
+
+Encoding can also be specified on a per tag basis using `encodeAsForTags`:
+
+    static encodeAsForTags = [tagName: 'raw']
+
+## Forced Encoding 
 
 The default configuration for new applications is fine for most use cases, and backwards compatible with existing plugins and tag libraries. However, you can also make your application even more secure by configuring Grails to always encode all output at the end of a response. This is done using the `filteringCodecForContentType` configuration:
 
@@ -93,5 +124,3 @@ Note that, if activated, the `staticparts` codec typically needs to be set to `r
         taglib = 'none' // escapes output from taglibs
         staticparts = 'raw' // escapes output from static template parts
     }
-
-# Tag Libraries and Encoding
