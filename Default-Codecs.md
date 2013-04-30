@@ -107,6 +107,18 @@ Encoding can also be specified on a per tag basis using `encodeAsForTags`:
 
     static encodeAsForTags = [tagName: 'raw']
 
+## Context Sensitive Encoding Switching
+
+Certain tags require certain encodings and Grails features the ability to enable a codec only a certain part of a tag's execution using the `withCodec` method. Consider for example the `<g:javascript>` tag which allows you to embed JavaScript code in the page. This tag requires JavaScript encoding, not HTML coding for the execution of the body of the tag (but not for the markup that is output): 
+
+    out.println '<script type="text/javascript">'
+    withCodec(expressionCodec:"JavaScript") {
+        out << body()
+    }
+    out.println()
+    out.println '</script>'
+
+
 ## Forced Encoding 
 
 The default configuration for new applications is fine for most use cases, and backwards compatible with existing plugins and tag libraries. However, you can also make your application even more secure by configuring Grails to always encode all output at the end of a response. This is done using the `filteringCodecForContentType` configuration:
