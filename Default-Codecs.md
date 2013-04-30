@@ -139,3 +139,38 @@ Note that, if activated, the `staticparts` codec typically needs to be set to `r
         taglib = 'none' // escapes output from taglibs
         staticparts = 'raw' // escapes output from static template parts
     }
+
+
+# Comments
+
+It has all the information there I think, but it could do with a more solid intro. Perhaps:
+
+**Start quote**
+
+Cross Site Scripting (XSS) attacks are a common attack vector for web applications. They typically involve submitting HTML or Javascript code in a form such that when that code is displayed, the browser does something nasty. It could be as simple as popping up an alert box, or it could be much worse. The solution is to escape all untrusted user input when it is displayed in a page. For example,
+
+    <script>alert('Got ya!');</script>
+
+will become
+
+    &lt;script&gt;alert('Got ya!');&lt;/script&gt;
+
+when rendered, nullifying the effects of the malicious input.
+
+By default, Grails plays it safe and escapes all content in `${}` expressions in GSPs. All the standard GSP tags are also safe by default, escaping any relevant attribute values.
+
+So what happens when you want to stop Grails from escaping some content? There are valid use cases for putting HTML into the database and rendering it as-is, as long as that content is *trusted*. In such cases, you can tell Grails that the content is safe as should be rendered raw, i.e. without any escaping:
+
+    <section>${raw(page.content)}</section>
+
+The `raw()` method you see here is available from controllers, tag libraries and GSP pages.
+
+{warning}Although Grails plays it safe by default, that is no guarantee that your application will be invulnerable to an XSS-style attack. Such an attack is less likely to succeed than would otherwise be the case, but developers should always be conscious of potential attack vectors and attempt to uncover vulnerabilities in the application during testing. It's also easy to switch to an unsafe default, thereby increasing the risk of a vulnerability being introduced.{warning}
+
+It's difficult to make a solution that works for everyone, and so Grails provides a lot of flexibility with regard to fine-tuning how escaping works, allowing you to keep most of your application safe while switching off default escaping or changing the codec used for pages, tags, page fragments, and more.
+
+## Configuration
+
+...
+**End quote**
+
