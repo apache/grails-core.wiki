@@ -1,5 +1,7 @@
 Details on the upcoming improvements to REST support for Grails 2.3
 
+!!THIS DOCUMENT IS A DRAFT / WIP AND IS NOT FULLY FLESHED OUT YET!!
+
 # Proposal: REST Client Improvements
 
 Grails currently ships with no built in web services client library. This means users often get lost trying out one of the available plugins or try to use the abomination that is [Groovy's WSClient library](http://groovy.codehaus.org/GroovyWS).
@@ -65,4 +67,36 @@ The `marshaller` and `unmarshaller` can either be a closure or a class that defi
 
 # Proposal: REST Server Improvements
 
-TODO
+Current versions of Grails feature some REST support, but it has limitations and requires more work than necessary. It is also not integrated within any client-side support and the integration with URL mappings is weak.
+
+URL mappings need to be extended to be aware of the HTTP method, and the current 'resource' linking mechanism extended to allow nesting of resources and representation of both single (no id) and multiple resources.
+
+A URL mapping such using `resource` will change to
+
+    "/book"(resource:'book')
+
+Will create URL mappings like:
+
+| URL                  | Grails Action |
+|----------------------|---------------|
+| GET    /book/create  | create        |      
+| POST   /book         | save          |  
+| GET    /book         | show          |    
+| GET    /book/edit    | edit          |    
+| PUT    /book         | update        |   
+| DELETE /book         | delete        |
+
+
+A URL mapping such as, using `resources` instead of `resource`
+
+    "/books"(resources:'book')
+
+| URL                  | Grails Action |
+|----------------------|---------------|
+| GET    /books        | index        |   
+| GET    /books/create  | create        |      
+| POST   /books         | save          |  
+| GET    /books/1       | show          |    
+| GET    /books/1/edit  | edit          |    
+| PUT    /books/1         | update        |   
+| DELETE /books/1         | delete        |
