@@ -66,14 +66,14 @@ GSP features the ability to automatically HTML encode GSP expressions, and as of
 
 GSP features several codecs that it uses when writing the page to the response. The codecs are configured in the `codecs` block and are described below:
 
-* `expression` - The expression code is used to encode any code found within ${..} expressions. The default for newly created application is `html` encoding.
+* `expression` - The expression codec is used to encode any code found within ${..} expressions. The default for newly created application is `html` encoding.
 * `scriptlet` - Used for output from GSP scriplets (<% %>, <%= %> blocks). The default for newly created applications is `html` encoding
 * `taglib` - Used to encode output from GSP tag libraries. The default is `none` for new applications, as typically it is the responsibility of the tag author to define the encoding of a given tag and by specifying `none` Grails remains backwards compatible with older tag libraries.
 * `staticparts` - Used to encode the raw markup output by a GSP page. The default is `none`.
 
 ## Double Encoding Prevention
 
-Versions of Grails prior to 2.3, included the ability to set the default codec to `html`, however enabling this setting sometimes provided problematic when using existing plugins due to encoding being applied twice (once by the `html` codec and then again if the plugin manually called `encodeAsHTML`).
+Versions of Grails prior to 2.3, included the ability to set the default codec to `html`, however enabling this setting sometimes proved problematic when using existing plugins due to encoding being applied twice (once by the `html` codec and then again if the plugin manually called `encodeAsHTML`).
 
 Grails 2.3 includes double encoding prevention so that when an expression is evaluated, it will not encode if the data has already been encoded (Example `${foo.encodeAsHTML()}`).
 
