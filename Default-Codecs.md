@@ -61,7 +61,7 @@ It's difficult to make a solution that works for everyone, and so Grails provide
 
 ## Configuration
 
-Grails provides a number of ways to prevent Cross Site Scripting (XSS) attacks, depending on your level of paranoia. It is recommended that you review the configuration of a newly created Grails application to garner an understanding of XSS prevention works in Grails.
+It is recommended that you review the configuration of a newly created Grails application to garner an understanding of XSS prevention works in Grails.
 
 GSP features the ability to automatically HTML encode GSP expressions, and as of Grails 2.3 this is the default configuration.  The default configuration (found in `Config.groovy`) for a newly created Grails application can be seen below:
 
