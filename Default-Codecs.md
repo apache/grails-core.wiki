@@ -69,6 +69,13 @@ GSP features several codecs that it uses when writing the page to the response. 
 * `taglib` - Used to encode output from GSP tag libraries. The default is `none` for new applications, as typically it is the responsibility of the tag author to define the encoding of a given tag and by specifying `none` Grails remains backwards compatible with older tag libraries.
 * `staticparts` - Used to encode the raw markup output by a GSP page. The default is `none`.
 
+## Double Encoding Prevention
+
+
+## Raw Output
+
+## Per Plugin Configuration
+
 ## Forced Escaping 
 
 The default configuration for new applications is fine for most use cases, and backwards compatible with existing plugins and tag libraries. However, you can also make your application even more secure by configuring Grails to always encode all output at the end of a response. This is done using the `filteringCodecForContentType` configuration:
@@ -80,9 +87,11 @@ The default configuration for new applications is fine for most use cases, and b
 
 Note that, if activated, the `staticparts` codec typically needs to be set to `raw` so that static markup is not encoded:
 
-   codecs {
-       expression = 'html' // escapes values inside ${}
-       scriptlet = 'html' // escapes output from scriptlets in GSPs
-       taglib = 'none' // escapes output from taglibs
-       staticparts = 'raw' // escapes output from static template parts
-   }
+    codecs {
+        expression = 'html' // escapes values inside ${}
+        scriptlet = 'html' // escapes output from scriptlets in GSPs
+        taglib = 'none' // escapes output from taglibs
+        staticparts = 'raw' // escapes output from static template parts
+    }
+
+# Tag Libraries and Encoding
