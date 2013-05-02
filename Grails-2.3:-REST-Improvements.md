@@ -31,7 +31,7 @@ The higher level client, which will use the low-level client internally, will bu
 
 Instances can be retrieved an unmarshalled with the regular `get` method (which will issue a GET request):
 
-    def b = Book.get(1)
+    def b = Book.get(1) // -> GET /books
 
 Or asynchronously:
 
@@ -39,14 +39,14 @@ Or asynchronously:
         ..
     }
 
-Creating a new resource can be done with `save` (which will issue PUT with the marshalled object):
+Creating a new resource can be done with `save` (which will issue POST with the marshalled object):
 
-    new Book(title:"The Stand").save()
+    new Book(title:"The Stand").save() // -> POST /books
 
-Updating a resource can be done with 'save' on an existing resource (which will issue a POST with the marshalled object):
+Updating a resource can be done with 'save' on an existing resource (which will issue a PUT with the marshalled object):
 
-    def b = Book.get(1)
-    b.save()
+    def b = Book.get(1) // -> GET /books/1
+    b.save()            // -> PUT /books/1
 
 Basic GORM queries are supported with query parameters:
 
