@@ -69,6 +69,8 @@ The `marshaller` and `unmarshaller` can either be a closure or a class that defi
 
 Current versions of Grails feature some REST support, but it has limitations and requires more work than necessary. It is also not integrated within any client-side support and the integration with URL mappings is weak.
 
+## URL Mappings Enhancements
+
 URL mappings need to be extended to be aware of the HTTP method, and the current 'resource' linking mechanism extended to allow nesting of resources and representation of both single (no id) and multiple resources.
 
 A URL mapping such using `resource` will change to
@@ -100,3 +102,25 @@ A URL mapping such as, using `resources` instead of `resource`
 | GET    /books/1/edit  | edit          |    
 | PUT    /books/1         | update        |   
 | DELETE /books/1         | delete        |
+
+## Link Generation Enhancements
+
+The current implementation of `<g:link>` does not understand reverse generation links based on HTTP method. The link generation of Grails is to be enhanced to allow the specification of the HTTP method and in accordance generate the appropriate link (including hidden http method override):
+
+    <g:link controller="books">..</g:link> -> /books
+    <g:link controller="books" action="create">..</g:link> -> /books/create
+    <g:form controller="books" method="POST"> -> /books 
+    <g:link controller="books" id="1"> -> /books/1    
+    <g:link controller="books" action="edit" id="1"> -> /books/edit/1    
+    <g:form controller="books" id="1" method="PUT"> -> /books/1 
+    <g:form controller="books" id="1" method="DELETE"> -> /books/1 
+
+## Response Rendering Enhancements
+
+A new `respondWith` method will be added that simplifies handling responses for 
+
+## Pluggable Renderers
+
+## Vnd.Error and HAL Support
+
+* vnd.error - https://github.com/blongden/vnd.error
