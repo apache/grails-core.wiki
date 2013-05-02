@@ -18,52 +18,65 @@ The proposal for the low level client is to port and enhance the [rest-client-bu
 
 The higher level client, which will use the low-level client internally, will build on the [Grails Data](https://github.com/SpringSource/grails-data-mapping) APIs and provide a GORM implementation for REST
 
-    class Book {
-        
-        String title
+```groovy
+class Book {
+    
+    String title
 
-        static mapWith = "REST"
-        static mapping = {
-             endpoint "/books"
-             format "xml"
-        }
+    static mapWith = "REST"
+    static mapping = {
+         endpoint "/books"
+         format "xml"
     }
+}
+```
 
 Instances can be retrieved an unmarshalled with the regular `get` method (which will issue a GET request):
 
-    def b = Book.get(1) // -> GET /books
+```groovy
+def b = Book.get(1) // GET /books
+```
 
 Or asynchronously:
 
-    Book.async.get(1).onComplete { book ->
-        ..
-    }
+```groovy
+Book.async.get(1).onComplete { book ->
+    ...
+}
+```
 
 Creating a new resource can be done with `save` (which will issue POST with the marshalled object):
 
-    new Book(title:"The Stand").save() // -> POST /books
+```groovy
+new Book(title:"The Stand").save() // POST /books
+```
 
 Updating a resource can be done with 'save' on an existing resource (which will issue a PUT with the marshalled object):
 
-    def b = Book.get(1) // -> GET /books/1
-    b.save()            // -> PUT /books/1
+```groovy
+def b = Book.get(1) // GET /books/1
+b.save()            // PUT /books/1
+```
 
 Basic GORM queries are supported with query parameters:
 
-    def b = Book.findByTitle("The Stand") // Query /book?title=The%20Stand
-
+```groovy
+def b = Book.findByTitle("The Stand") // GET /books?title=The%20Stand
+```
 For more advanced queries, one proposal is to support MongoDB's JSON query format (TBD).
 
 Marshalling and unmarshalling is done automatically unless a marshaller or unmarshaller is specified:
 
-    static mapping = {
-        marshaller { obj, xml ->
-            xml.book(title:obj.title)
-        }
-        unmarshaller { obj, xml ->
-            obj.title = xml.@title.text()
-        }
+```groovy
+static mapping = {
+    marshaller { obj, xml ->
+        xml.book(title:obj.title)
     }
+    unmarshaller { obj, xml ->
+        obj.title = xml.@title.text()
+    }
+}
+```
 
 The `marshaller` and `unmarshaller` can either be a closure or a class that defines `marshall` and `unmarshall` methods. 
 
@@ -75,9 +88,11 @@ Current versions of Grails feature some REST support, but it has limitations and
 
 URL mappings need to be extended to be aware of the HTTP method, and the current 'resource' linking mechanism extended to allow nesting of resources and representation of both single (no id) and multiple resources.
 
-A URL mapping such using `resource` will change to
+A URL mapping using `resource`:
 
-    "/book"(resource:'book')
+```groovy
+"/book"(resource:'book')
+```
 
 Will create URL mappings like:
 
@@ -91,86 +106,100 @@ Will create URL mappings like:
 | DELETE /book         | delete        |
 
 
-A URL mapping such as, using `resources` instead of `resource`
+A URL mapping using `resources` instead of `resource`
 
-    "/books"(resources:'book')
+```groovy
+"/books"(resources:'book')
+```
 
-| URL                  | Grails Action |
-|----------------------|---------------|
-| GET    /books        | index        |   
+Will create URL mappings like:
+
+| URL                   | Grails Action |
+|-----------------------|---------------|
+| GET    /books         | index         |   
 | GET    /books/create  | create        |      
 | POST   /books         | save          |  
 | GET    /books/1       | show          |    
 | GET    /books/1/edit  | edit          |    
-| PUT    /books/1         | update        |   
-| DELETE /books/1         | delete        |
+| PUT    /books/1       | update        |   
+| DELETE /books/1       | delete        |
 
 ## Link Generation Enhancements
 
 The current implementation of `<g:link>` does not understand reverse generation links based on HTTP method. The link generation of Grails is to be enhanced to allow the specification of the HTTP method and in accordance generate the appropriate link (including hidden http method override):
 
-    <g:link controller="books">..</g:link> -> /books
-    <g:link controller="books" action="create">..</g:link> -> /books/create
-    <g:form controller="books" method="POST"> -> /books 
-    <g:link controller="books" id="1"> -> /books/1    
-    <g:link controller="books" action="edit" id="1"> -> /books/edit/1    
-    <g:form controller="books" id="1" method="PUT"> -> /books/1 
-    <g:form controller="books" id="1" method="DELETE"> -> /books/1 
+```jsp
+<g:link controller="books">...</g:link> -> /books
+<g:link controller="books" action="create">...</g:link> -> /books/create
+<g:form controller="books" method="POST"> -> /books 
+<g:link controller="books" id="1"> -> /books/1    
+<g:link controller="books" action="edit" id="1"> -> /books/edit/1    
+<g:form controller="books" id="1" method="PUT"> -> /books/1 
+<g:form controller="books" id="1" method="DELETE"> -> /books/1 
+```
 
 ## Response Rendering Enhancements
 
 A new `respond` method will be added that simplifies handling responses for RESTful controller actions. The following code
 
-    class BookController {
-        def show(Long id) {
-            respond Book.get(id), formats:['xml', 'json', 'html']
-        }
+```groovy
+class BookController {
+    def show(Long id) {
+        respond Book.get(id), formats:['xml', 'json', 'html']
     }
+}
+```
 
-Would be equivalent to writing
+Would be equivalent to this:
 
-    class BookController {
-        def show(Long id) {
-            def b = Book.get(id)   
-            if(b) {
-                withFormat {
-                    xml {
-                        render b as XML
-                    }
-                    json {
-                        render b as JSON
-                    }
-                    html book: b
+```groovy
+class BookController {
+    def show(Long id) {
+        def b = Book.get(id)   
+        if(b) {
+            withFormat {
+                xml {
+                    render b as XML
                 }
-            }
-            else {
-               render status:404
+                json {
+                    render b as JSON
+                }
+                html book: b
             }
         }
+        else {
+           render status:404
+        }
     }
+}
+```
 
 It will also be possible to implement this declaratively:
 
-    class BookController {
-        static respondWith = [show:['json', 'xml', 'html']]
-        def show(Long id) {
-            respond Book.get(id)
-        }
+```groovy
+class BookController {
+    static respondWith = [show:['json', 'xml', 'html']]
+    def show(Long id) {
+        respond Book.get(id)
     }
+}
+```
 
 ## Automatic Binding to command and domain classes from JSON / XML / Params
 
 Command/Domain object binding will be updated to support binding from JSON and XML packets (in addition to the existing params support) if the request matches a RESTful pattern and the content type is appropriate. Creating and Updating will be possible with:
 
-    class BookController {
-        static respondsWith = [update:['json', 'xml', 'html']]
-        def update(Book updatedBook) {
-            Book.withTransaction {
-                updatedBook.save()
-                respond updatedBook
-            }
+```groovy
+class BookController {
+    static respondsWith = [update:['json', 'xml', 'html']]
+    def update(Book updatedBook) {
+        Book.withTransaction {
+            updatedBook.save()
+            respond updatedBook
         }
     }
+}
+```
 
 ## Extended REST Scaffolding plugin (external to core)
 
@@ -182,13 +211,11 @@ A pluggable object rendering API will be provided with implementations that uses
 
 ## Error Rendering & Vnd.Error 
 
-If the `respond` method is passed a domain or command object that has errors then an appropriate error response will automatically be returned. Error renderers will be customizable with a build in option to support vnd.error
-
-* vnd.error - https://github.com/blongden/vnd.error
+If the `respond` method is passed a domain or command object that has errors then an appropriate error response will automatically be returned. Error renderers will be customizable with a build in option to support [vnd.error](https://github.com/blongden/vnd.error)
 
 # HATEOS / Atom / HAL Support
 
-Integration will be added with the Spring Hateos project (https://github.com/SpringSource/spring-hateoas) to allow domain class and command objects to rendered as resources. 
+Integration will be added with the [Spring Hateos project](https://github.com/SpringSource/spring-hateoas) to allow domain class and command objects to rendered as resources. 
 
 A new `grails.rest.hateos.Resource` transformation will be added that can be applied to domain classes and command objects:
 
