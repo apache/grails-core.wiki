@@ -182,4 +182,17 @@ If the `respond` method is passed a domain or command object that has errors the
 
 * vnd.error - https://github.com/blongden/vnd.error
 
-# Atom / HAL Support
+# HATEOS / Atom / HAL Support
+
+Integration will be added with the Spring Hateos project (https://github.com/SpringSource/spring-hateoas) to allow domain class and command objects to rendered as resources. 
+
+A new `grails.rest.hateos.Resource` transformation will be added that can be applied to domain classes and command objects:
+
+    @Resource
+    class Book {
+        String title
+    }
+
+The transformation will generate a static inner class resource that extends Spring Hateos ResourceSupport and includes the properties of the domain. Two new methods, `toResource` and `fromResource` will be added to domain instances and command objects that allow conversion.
+
+The `respond` method covered earlier will detect the presence of the annotation and use the HATEOS resource representation if it exists.
