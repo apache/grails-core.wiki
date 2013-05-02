@@ -2,6 +2,8 @@ Details on the upcoming improvements to REST support for Grails 2.3
 
 !!THIS DOCUMENT IS A DRAFT / WIP AND IS NOT FULLY FLESHED OUT YET!!
 
+See JIRA issue [GRAILS-9888](http://jira.grails.org/browse/GRAILS-9888) for related issues and features as part of this proposal
+
 # Proposal: REST Client Improvements
 
 Grails currently ships with no built in web services client library. This means users often get lost trying out one of the available plugins or try to use the abomination that is [Groovy's WSClient library](http://groovy.codehaus.org/GroovyWS).
@@ -170,7 +172,9 @@ Command/Domain object binding will be updated to support binding from JSON and X
         }
     }
 
-##
+## Extended REST Scaffolding plugin (external to core)
+
+The scaffolding plugin will be extended to allow the generation of RESTful controllers out of the box
 
 ## Pluggable Renderers
 
