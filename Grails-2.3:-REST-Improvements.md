@@ -48,7 +48,7 @@ Updating a resource can be done with 'save' on an existing resource (which will 
     def b = Book.get(1)
     b.save()
 
-Basic GORM queries are supported are supported with query parameters:
+Basic GORM queries are supported with query parameters:
 
     def b = Book.findByTitle("The Stand") // Query /book?title=The%20Stand
 
