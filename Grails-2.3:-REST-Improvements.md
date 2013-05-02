@@ -117,10 +117,69 @@ The current implementation of `<g:link>` does not understand reverse generation 
 
 ## Response Rendering Enhancements
 
-A new `respondWith` method will be added that simplifies handling responses for 
+A new `respond` method will be added that simplifies handling responses for RESTful controller actions. The following code
+
+    class BookController {
+        def show(Long id) {
+            respond Book.get(id), formats:['xml', 'json', 'html']
+        }
+    }
+
+Would be equivalent to writing
+
+    class BookController {
+        def show(Long id) {
+            def b = Book.get(id)   
+            if(b) {
+                withFormat {
+                    xml {
+                        render b as XML
+                    }
+                    json {
+                        render b as JSON
+                    }
+                    html book: b
+                }
+            }
+            else {
+               render status:404
+            }
+        }
+    }
+
+It will also be possible to implement this declaratively:
+
+    class BookController {
+        static respondWith = [show:['json', 'xml', 'html']]
+        def show(Long id) {
+            respond Book.get(id)
+        }
+    }
+
+## Automatic Binding to command and domain classes from JSON / XML / Params
+
+Command/Domain object binding will be updated to support binding from JSON and XML packets (in addition to the existing params support) if the request matches a RESTful pattern and the content type is appropriate. Creating and Updating will be possible with:
+
+    class BookController {
+        static respondsWith = [update:['json', 'xml', 'html']]
+        def update(Book updatedBook) {
+            Book.withTransaction {
+                updatedBook.save()
+                respond updatedBook
+            }
+        }
+    }
+
+##
 
 ## Pluggable Renderers
 
-## Vnd.Error and HAL Support
+A pluggable object rendering API will be provided with implementations that uses Grails' existing JSON / XML marshalling, but also allow implementations to added that use Jackson or libraries like GSon
+
+## Error Rendering & Vnd.Error 
+
+If the `respond` method is passed a domain or command object that has errors then an appropriate error response will automatically be returned. Error renderers will be customizable with a build in option to support vnd.error
 
 * vnd.error - https://github.com/blongden/vnd.error
+
+# Atom / HAL Support
