@@ -124,18 +124,46 @@ Will create URL mappings like:
 | PUT    /books/1       | update        |   
 | DELETE /books/1       | delete        |
 
+## Nested Resources
+
+A mapping like this:
+
+```groovy
+"/books"(resources:'book') {
+  "/authors"(resources:"author")
+}
+```
+
+Will result in URLs like:
+
+| URL                   | Grails Action |
+|-----------------------|---------------|
+| GET    /books/1/authors | index         |   
+| GET    /books/1/authors/create  | create        |      
+| POST   /books/1/authors         | save          |  
+| GET    /books/1/authors/1       | show          |    
+| GET    /books/1/authors/edit/1  | edit          |    
+| PUT    /books/1/authors/1       | update        |   
+| DELETE /books/1/authors/1       | delete        |
+
 ## Link Generation Enhancements
 
 The current implementation of `<g:link>` does not understand reverse generation links based on HTTP method. The link generation of Grails is to be enhanced to allow the specification of the HTTP method and in accordance generate the appropriate link (including hidden http method override):
 
 ```jsp
-<g:link controller="books">...</g:link> -> /books
-<g:link controller="books" action="create">...</g:link> -> /books/create
-<g:form controller="books" method="POST"> -> /books 
-<g:link controller="books" id="1"> -> /books/1    
-<g:link controller="books" action="edit" id="1"> -> /books/edit/1    
-<g:form controller="books" id="1" method="PUT"> -> /books/1 
-<g:form controller="books" id="1" method="DELETE"> -> /books/1 
+<g:link resource="book">...</g:link> -> /books
+<g:link resource="book" action="create">...</g:link> -> /books/create
+<g:form resource="book" method="POST"> -> /books 
+<g:link resource="book" id="1"> -> /books/1    
+<g:link resource="book" action="edit" id="1"> -> /books/edit/1    
+<g:form resource="book" id="1" method="PUT"> -> /books/1 
+<g:form resource="book" id="1" method="DELETE"> -> /books/1 
+
+// nested resources
+<g:form resource="book/author" bookId="1" id="2" method="DELETE"> -> /books/1/authors/2
+<g:form resource="book/author" bookId="1" id="2" method="PUT"> -> /books/1/authors/2 
+<g:link resource="book/author" action="edit" bookId="1" id="2"> -> /books/1/authors/edit/1    
+etc.
 ```
 
 ## Response Rendering Enhancements
