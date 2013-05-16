@@ -146,6 +146,26 @@ Will result in URLs like:
 | PUT    /books/1/authors/1       | update        |   
 | DELETE /books/1/authors/1       | delete        |
 
+With single resources:
+
+```groovy
+"/book"(resource:'book') {
+  "/authors"(resources:"author")
+}
+```
+
+Will be:
+
+| URL                   | Grails Action |
+|-----------------------|---------------|
+| GET    /book/authors | index         |   
+| GET    /book/authors/create  | create        |      
+| POST   /book/authors         | save          |  
+| GET    /book/authors/1       | show          |    
+| GET    /book/authors/edit/1  | edit          |    
+| PUT    /book/authors/1       | update        |   
+| DELETE /book/authors/1       | delete        |
+
 ## Link Generation Enhancements
 
 The current implementation of `<g:link>` does not understand reverse generation links based on HTTP method. The link generation of Grails is to be enhanced to allow the specification of the HTTP method and in accordance generate the appropriate link (including hidden http method override):
