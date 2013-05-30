@@ -174,9 +174,12 @@ The current implementation of `<g:link>` does not understand reverse generation 
 <g:link resource="book">...</g:link> -> /books
 <g:link resource="book" action="create">...</g:link> -> /books/create
 <g:form resource="book" method="POST"> -> /books 
+<g:link resource="${book}"> -> /books/1    
 <g:link resource="book" id="1"> -> /books/1    
 <g:link resource="book" action="edit" id="1"> -> /books/edit/1    
 <g:form resource="book" id="1" method="PUT"> -> /books/1 
+<g:form resource="${book}" method="PUT"> -> /books/1 
+<g:form resource="${book}" method="DELETE"> -> /books/1 
 <g:form resource="book" id="1" method="DELETE"> -> /books/1 
 
 // nested resources
