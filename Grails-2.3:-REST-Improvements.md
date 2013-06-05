@@ -264,17 +264,22 @@ A pluggable object rendering API will be provided with implementations that uses
 
 If the `respond` method is passed a domain or command object that has errors then an appropriate error response will automatically be returned. Error renderers will be customizable with a build in option to support [vnd.error](https://github.com/blongden/vnd.error)
 
-# HATEOS / Atom / HAL Support
+# HATEOAS / Atom / HAL Support
 
-Integration will be added with the [Spring Hateos project](https://github.com/SpringSource/spring-hateoas) to allow domain class and command objects to rendered as resources. 
+The existing MimeType API will be extended to make it easy to define custom content types as encourages by HATEOAS principals.
 
-A new `grails.rest.hateos.Resource` transformation will be added that can be applied to domain classes and command objects:
+An @Resource annotation will be added that will transform domain instances adding an API to create Atom / HAL links.
 
-    @Resource
+    @Resource(contentType="application/vnd.books.org.book+json")
     class Book {
         String title
     }
-
-The transformation will generate a static inner class resource that extends Spring Hateos ResourceSupport and includes the properties of the domain. Two new methods, `toResource` and `fromResource` will be added to domain instances and command objects that allow conversion.
+    def b = new Book()
+    b.link(resource:"author", rel:"Book Author", contentType: Author.CONTENT_TYPE)
 
 The `respond` method covered earlier will detect the presence of the annotation and use the HATEOS resource representation if it exists.
+
+References:
+
+* [HAL](http://stateless.co/hal_specification.html)
+* [HATEOAS Presentation](http://www.slideshare.net/josdirksen/rest-from-get-to-hateoas)
