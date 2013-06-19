@@ -270,12 +270,15 @@ The existing MimeType API will be extended to make it easy to define custom cont
 
 An @Resource annotation will be added that will transform domain instances adding an API to create Atom / HAL links.
 
+```groovy
     @Resource(contentType="application/vnd.books.org.book+json")
     class Book {
         String title
     }
+
     def b = new Book()
     b.link(resource:"author", rel:"Book Author", contentType: Author.CONTENT_TYPE)
+```
 
 The `respond` method covered earlier will detect the presence of the annotation and use the HATEOS resource representation if it exists.
 
