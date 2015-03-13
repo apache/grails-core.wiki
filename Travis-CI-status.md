@@ -17,3 +17,4 @@
 | [mail](https://github.com/grails3-plugins/mail) | [![Build Status](https://travis-ci.org/grails3-plugins/mail.svg?branch=master)](https://travis-ci.org/grails3-plugins/mail) | The Grails Mail Plugin |
 | [quartz](https://github.com/grails3-plugins/quartz) | [![Build Status](https://travis-ci.org/grails3-plugins/quartz.svg?branch=master)](https://travis-ci.org/grails3-plugins/quartz) | This project provides integration of the Quartz scheduling framework into the Grails Framework |
 | [scaffolding](https://github.com/grails3-plugins/scaffolding) | [![Build Status](https://travis-ci.org/grails3-plugins/scaffolding.svg?branch=master)](https://travis-ci.org/grails3-plugins/scaffolding) | Scaffolding plugin for Grails 3 |
+Table generated with [this script](https://gist.github.com/lhotari/89abb98eaf8f740ef534)
