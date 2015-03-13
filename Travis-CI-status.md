@@ -1,8 +1,8 @@
-grails-core master branch [![Build Status](https://travis-ci.org/grails/grails-core.svg?branch=master)]
-(https://travis-ci.org/grails/grails-core)
-
-grails-core 2.5.x branch [![Build Status](https://travis-ci.org/grails/grails-core.svg?branch=2.5.x)]
-(https://travis-ci.org/grails/grails-core)
+| Branch                                                    | Build status                                                                                                            |
+|-----------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|
+| [master]()                                                | [![Build Status](https://travis-ci.org/grails/grails-core.svg?branch=master)](https://travis-ci.org/grails/grails-core) |
+| [2.5.x](https://github.com/grails/grails-core/tree/2.5.x) | [![Build Status](https://travis-ci.org/grails/grails-core.svg?branch=2.5.x)](https://travis-ci.org/grails/grails-core)  |
+| [2.4.x](https://github.com/grails/grails-core/tree/2.5.x) | [![Build Status](https://travis-ci.org/grails/grails-core.svg?branch=2.4.x)](https://travis-ci.org/grails/grails-core)  |
 
 
 
