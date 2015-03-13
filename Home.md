@@ -1,16 +1,3 @@
 Welcome to the core Grails wiki.
 
-Long term features/changes
---------------------------
-
-* [Artifact Namespaces](wiki/Artifact-Namespaces)
-* [GSP encoding](wiki/Default-Codecs)
-* [GSP variables](wiki/GSP-Variables)
-* [Plugin-provided URL mappings](wiki/Overriding-Url-Mappings)
-* [Web descriptor generation](wiki/Generate-Web-Descriptor)
-* [Clustered hosting and Cloud infrastructure](wiki/Clustered-hosting---cloud-infrastructure)
-* [Signing plugins ](wiki/Plugin-authenticity)
-* [Bean fields](wiki/bean-fields-core-integration)
-* [Artifactory Plugin Central Migration](wiki/artifactory-migration)
-* [Cache Plugin](wiki/cache-plugin)
-* [Data Binding](wiki/Data-Binding)
+[Travis CI status](Travis-CI-status)
