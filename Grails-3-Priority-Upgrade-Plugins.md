@@ -7,6 +7,7 @@
 | cookie            | No            |                           |
 | cookie-session    | No            |                           |
 | console           | No            |                           |
+| constraints       | No            |                           |
 | i18n-templates    | No            |                           |
 | jms               | No            |                           |
 | jasper            | No            |                           |
@@ -20,5 +21,4 @@
 | shiro             | No            |                           |
 | twitter-bootstrap | No            |                           |
 | remote-control    | No            |                           |
-
 
