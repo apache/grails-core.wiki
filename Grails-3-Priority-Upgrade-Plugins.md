@@ -1,6 +1,7 @@
 | Plugin            | Upgraded?     |  Notes                    |
 |-------------------|---------------|---------------------------|
 | spring-security-* | No            | Suite of security plugins |
+| audit-logging     | No            |                           |
 | build-test-data   | No            |                           |
 | cache-headers     | No            |                           |
 | code-coverage     | No            | Replaced by [Gradle plugin](https://github.com/stevesaliman/gradle-cobertura-plugin)|
@@ -10,6 +11,7 @@
 | console           | No            |                           |
 | constraints       | No            |                           |
 | export            | No            |                           |
+| excel-export      | No            |                           |
 | elastic search    | No            |                           |
 | i18n-templates    | No            |                           |
 | jms               | No            |                           |
