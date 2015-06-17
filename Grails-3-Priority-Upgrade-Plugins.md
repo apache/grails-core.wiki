@@ -2,16 +2,20 @@
 |-------------------|---------------|---------------------------|
 | spring-security-* | No            | Suite of security plugins |
 | build-test-data   | No            |                           |
+| cache-headers     | No            |                           |
 | code-coverage     | No            | Replaced by [Gradle plugin](https://github.com/stevesaliman/gradle-cobertura-plugin)|
 | codenarc          | No            | Replaced by [Gradle plugin](https://docs.gradle.org/current/userguide/codenarc_plugin.html)|
 | cookie            | No            |                           |
 | cookie-session    | No            |                           |
 | console           | No            |                           |
 | constraints       | No            |                           |
+| export            | No            |                           |
+| elastic search    | No            |                           |
 | i18n-templates    | No            |                           |
 | jms               | No            |                           |
 | jasper            | No            |                           |
 | jodatime          | Almost        | Upgraded via pull request |
+| rendering         | No            |                           |
 | routing           | No            |                           |
 | routing-jms       | No            |                           |
 | activemq          | No            |                           |
