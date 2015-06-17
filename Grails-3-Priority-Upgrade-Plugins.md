@@ -3,7 +3,7 @@
 | spring-security-* | No            | Suite of security plugins |
 | build-test-data   | No            |                           |
 | code-coverage     | No            | Replaced by [Gradle plugin](https://github.com/stevesaliman/gradle-cobertura-plugin)|
-| codenarc          | No            | Replaced by [Gradle plugin|https://docs.gradle.org/current/userguide/codenarc_plugin.html]|
+| codenarc          | No            | Replaced by [Gradle plugin](https://docs.gradle.org/current/userguide/codenarc_plugin.html)|
 | cookie            | No            |                           |
 | cookie-session    | No            |                           |
 | console           | No            |                           |
