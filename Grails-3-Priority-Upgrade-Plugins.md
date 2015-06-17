@@ -17,6 +17,7 @@
 | jms               | No            |                           |
 | jasper            | No            |                           |
 | jodatime          | Almost        | Upgraded via pull request |
+| rabbitmq-native   | No            |                           |
 | rendering         | No            |                           |
 | routing           | No            |                           |
 | routing-jms       | No            |                           |
