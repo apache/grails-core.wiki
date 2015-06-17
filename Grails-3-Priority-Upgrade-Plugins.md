@@ -25,3 +25,6 @@
 | shiro             | No            |                           |
 | twitter-bootstrap | No            |                           |
 | remote-control    | No            |                           |
+| mail              | No            |                           |
+| csv               | No            |                           |
+| spring-websocket  | No            |                           |
