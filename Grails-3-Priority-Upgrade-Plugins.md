@@ -3,7 +3,7 @@
 | spring-security-* | No            | Suite of security plugins |
 | audit-logging     | No            |                           |
 | build-test-data   | No            |                           |
-| cache-headers     | No            |                           |
+| cache-headers     | Yes           | [Committed but not released](https://github.com/grails-plugins/grails-cache-headers/commit/6d5a41c486e5635650cf02eee84a6a559d10143f)                          |
 | code-coverage     | No            | Replaced by [Gradle plugin](https://github.com/stevesaliman/gradle-cobertura-plugin)|
 | codenarc          | No            | Replaced by [Gradle plugin](https://docs.gradle.org/current/userguide/codenarc_plugin.html)|
 | cookie            | No            |                           |
