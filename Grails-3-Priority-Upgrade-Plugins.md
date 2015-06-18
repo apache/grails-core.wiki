@@ -28,6 +28,6 @@
 | shiro             | No            |                           |
 | twitter-bootstrap | No            |                           |
 | remote-control    | No            |                           |
-| mail              | No            |                           |
+| mail              | Yes           | [Since 2.0.0.RC1](https://bintray.com/grails/plugins/org.grails.plugins%3Amail/view)         |
 | csv               | No            |                           |
-| spring-websocket  | No            |                           |
+| spring-websocket  | Yes           | [Since 2.0.0](https://bintray.com/zyro/maven/grails-spring-websocket/view)                          |
