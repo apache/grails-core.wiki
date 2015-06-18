@@ -9,7 +9,7 @@
 | cookie            | No            |                           |
 | cookie-session    | No            |                           |
 | console           | Yes           | [Since 2.0.0](https://bintray.com/sheehan/grails-plugins/org.grails.plugins%3Aconsole/view)                           |
-| constraints       | No            |                           |
+| constraints       | No            |  To be replaced by core plugin                         |
 | export            | No            |                           |
 | excel-export      | No            |                           |
 | elastic search    | No            |                           |
