@@ -8,7 +8,7 @@
 | codenarc          | No            | Replaced by [Gradle plugin](https://docs.gradle.org/current/userguide/codenarc_plugin.html)|
 | cookie            | No            |                           |
 | cookie-session    | No            |                           |
-| console           | Yes           | [Since 2.0.0](https://bintray.com/sheehan/grails-plugins/org.grails.plugins%3Aconsole/view                           |
+| console           | Yes           | [Since 2.0.0](https://bintray.com/sheehan/grails-plugins/org.grails.plugins%3Aconsole/view)                           |
 | constraints       | No            |                           |
 | export            | No            |                           |
 | excel-export      | No            |                           |
