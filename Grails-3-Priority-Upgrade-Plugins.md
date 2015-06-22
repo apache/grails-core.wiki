@@ -10,7 +10,7 @@
 | cookie-session    | No            |                           |
 | console           | Yes           | [Since 2.0.0](https://bintray.com/sheehan/grails-plugins/org.grails.plugins%3Aconsole/view)                           |
 | constraints       | No            |  To be replaced by core plugin                         |
-| export            | No            |                           |
+| export            | Yes           | Since 2.0-SNAPSHOT                          |
 | excel-export      | No            |                           |
 | elastic search    | No            |                           |
 | i18n-templates    | No            |                           |
@@ -18,7 +18,7 @@
 | jasper            | No            |                           |
 | jodatime          | Almost        | Upgraded via pull request |
 | rabbitmq-native   | No            |                           |
-| rendering         | No            |                           |
+| rendering         | Yes            | Since 2.0.0-SNAPSHOT                          |
 | routing           | No            |                           |
 | routing-jms       | No            |                           |
 | activemq          | No            |                           |
