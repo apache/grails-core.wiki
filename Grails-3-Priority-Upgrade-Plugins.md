@@ -13,6 +13,7 @@
 | export            | Yes           | Since 2.0.0-SNAPSHOT                          |
 | excel-export      | No            |                           |
 | elastic search    | No            |                           |
+| feeds    | No            |                           |
 | i18n-templates    | No            |                           |
 | jms               | No            |                           |
 | jasper            | No            |                           |
