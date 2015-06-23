@@ -16,7 +16,7 @@
 | i18n-templates    | No            |                           |
 | jms               | No            |                           |
 | jasper            | No            |                           |
-| jodatime          | Almost        | Upgraded via pull request |
+| jodatime          | Yes        | Since 2.0.0-SNAPSHOT |
 | rabbitmq-native   | No            |                           |
 | rendering         | Yes            | Since 2.0.0-SNAPSHOT                          |
 | routing           | No            |                           |
