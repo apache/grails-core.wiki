@@ -22,8 +22,8 @@
 | routing           | No            |                           |
 | routing-jms       | No            |                           |
 | activemq          | No            |                           |
-| greenmail         | No            |                           |
-| asynchronous-mail | No            |                           |
+| greenmail         | Yes           |  Since 2.0.0-SNAPSHOT                         |
+| asynchronous-mail | Yes            |  [Awaiting Release](https://github.com/kefirfromperm/grails-asynchronous-mail/commit/7f339fa276d8496133c893c8e4a429534b0684ba)                         |
 | fixtures          | No            |                           |
 | shiro             | No            |                           |
 | twitter-bootstrap | No            |                           |
