@@ -19,6 +19,7 @@
 | jms               | No            |                           |
 | jasper            | No            |                           |
 | jodatime          | Yes        | Since 2.0.0-SNAPSHOT |
+| oauth   | No            |                           |
 | rabbitmq-native   | No            |                           |
 | rendering         | Yes            | Since 2.0.0-SNAPSHOT                          |
 | routing           | No            |                           |
