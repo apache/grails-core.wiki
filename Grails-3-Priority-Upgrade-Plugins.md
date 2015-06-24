@@ -14,6 +14,7 @@
 | excel-export      | No            |                           |
 | elastic search    | No            |                           |
 | feeds    | No            |                           |
+| filter-pane    | No            |                           |
 | i18n-templates    | No            |                           |
 | jms               | No            |                           |
 | jasper            | No            |                           |
