@@ -16,7 +16,7 @@
 | feeds    | Yes            |   Since 2.0.0-SNAPSHOT                        |
 | filter-pane    | No            |                           |
 | i18n-templates    | No            |                           |
-| jms               | No            |                           |
+| jms               | No            | In progress, 2.0.0-SNAPSHOT is available |
 | jasper            | No            |                           |
 | jodatime          | Yes        | Since 2.0.0-SNAPSHOT |
 | oauth   | No            |                           |
