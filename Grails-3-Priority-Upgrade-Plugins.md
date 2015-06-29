@@ -11,7 +11,7 @@
 | console           | Yes           | [Since 2.0.0](https://bintray.com/sheehan/grails-plugins/org.grails.plugins%3Aconsole/view)                           |
 | constraints       | No            |  To be replaced by core plugin                         |
 | export            | Yes           | Since 2.0.0-SNAPSHOT                          |
-| excel-export      | No            |                           |
+| excel-export      | Yes           | Since 2.0.0-SNAPSHOT                          |
 | elastic search    | No            |                           |
 | feeds    | Yes            |   Since 2.0.0-SNAPSHOT                        |
 | filter-pane    | No            |                           |
