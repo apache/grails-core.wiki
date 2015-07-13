@@ -24,7 +24,7 @@
 | rendering         | Yes            | Since 2.0.0-SNAPSHOT                          |
 | routing           | No            |                           |
 | routing-jms       | No            |                           |
-| activemq          | No            |                           |
+| activemq          | No            | Unclear if needed. The plugin doesn't do much other than register the `jmsConnectionFactory` bean and boot can do that automatically via `org.springframework.boot.autoconfigure.jms.activemq.ActiveMQConnectionFactoryConfiguration`. See [jms plugin docs](http://gpc.github.io/jms/snapshot/guide/jmsProvider.html#activeMqExample)                          |
 | greenmail         | Yes           |  Since 2.0.0-SNAPSHOT                         |
 | asynchronous-mail | Yes            |  [Awaiting Release](https://github.com/kefirfromperm/grails-asynchronous-mail/commit/7f339fa276d8496133c893c8e4a429534b0684ba)                         |
 | fixtures          | No            |                           |
