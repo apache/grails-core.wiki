@@ -19,7 +19,7 @@
 | jms               | No            | In progress, 2.0.0-SNAPSHOT is available |
 | jasper            | No            |                           |
 | jodatime          | Yes        | Since 2.0.0-SNAPSHOT |
-| oauth   | No            |                           |
+| oauth             | Yes           | [Pull Request Submitted](https://github.com/antony/grails-oauth-scribe/pull/48)              |
 | rabbitmq-native   | No            |                           |
 | rendering         | Yes            | Since 2.0.0-SNAPSHOT                          |
 | routing           | No            |                           |
