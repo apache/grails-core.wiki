@@ -32,6 +32,6 @@
 | twitter-bootstrap | Yes           | [Pull Request](https://github.com/groovydev/twitter-bootstrap-grails-plugin/pull/131)                          |
 | remote-control    | No            |                           |
 | mail              | Yes           | [Since 2.0.0.RC1](https://bintray.com/grails/plugins/org.grails.plugins%3Amail/view)         |
-| csv               | Yes           | [Pull Request](https://github.com/pedjak/grails-csv/pull/2)                         |
+| csv               | Yes           | Since 1.0 |
 | resources     | No            |                           |
 | spring-websocket  | Yes           | [Since 2.0.0](https://bintray.com/zyro/maven/grails-spring-websocket/view)                          |
