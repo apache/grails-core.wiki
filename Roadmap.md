@@ -14,7 +14,7 @@ New feature planned include:
   * Renderer convention
   * Removal of `org.json` and `GSon` to unify around `JsonBuilder` 
   * Namespaced marshallers
-  * UrlMappings for members and collections (per discussion with davydotcom )
+  * UrlMappings for members and collections 
 * AngularJS / SPA framework support
   * AngularJS profile
 
