@@ -16,7 +16,7 @@
 | feeds    | Yes            |   Since 2.0.0-SNAPSHOT                        |
 | filter-pane    | No            |                           |
 | i18n-templates    | No            |                           |
-| jms               | No            | In progress, 2.0.0-SNAPSHOT is available |
+| jms               | yes            | 2.0.0.M1 |
 | jasper            | No            |                           |
 | jodatime          | Yes        | Since 2.0.0-SNAPSHOT |
 | oauth             | Yes           | [Pull Request Submitted](https://github.com/antony/grails-oauth-scribe/pull/48)              |
