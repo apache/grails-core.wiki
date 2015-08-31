@@ -1,7 +1,7 @@
 | Plugin            | Upgraded?     |  Notes                    |
 |-------------------|---------------|---------------------------|
-| spring-security-* | No            | Suite of security plugins |
-| audit-logging     | Yes            | [Pull request](https://github.com/robertoschwald/grails-audit-logging-plugin/pull/15)                          |
+| spring-security-* | Yes            | 3.0.0.M1 and above |
+| audit-logging     | Yes            | 2.0.0-SNAPSHOT   |
 | build-test-data   | No            |                           |
 | cache-headers     | Yes           | [Committed but not released](https://github.com/grails-plugins/grails-cache-headers/commit/6d5a41c486e5635650cf02eee84a6a559d10143f)                          |
 | code-coverage     | No            | Replaced by [Gradle plugin](https://github.com/stevesaliman/gradle-cobertura-plugin)|
