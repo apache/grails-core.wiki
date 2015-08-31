@@ -35,3 +35,4 @@
 | csv               | Yes           | Since 1.0 |
 | resources     | No            |                           |
 | spring-websocket  | Yes           | [Since 2.0.0](https://bintray.com/zyro/maven/grails-spring-websocket/view)                          |
+| webflow           | No |
