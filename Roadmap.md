@@ -17,6 +17,8 @@ New feature planned include:
   * UrlMappings for members and collections 
 * AngularJS / SPA framework support
   * AngularJS profile
+* Hibernate 5 Support in GORM
+* MongoDB 3.0 Driver Support in GORM
 
 
 ## Grails 3.2
