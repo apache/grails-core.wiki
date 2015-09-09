@@ -19,6 +19,8 @@ New feature planned include:
   * AngularJS profile
 * Hibernate 5 Support in GORM
 * MongoDB 3.0 Driver Support in GORM
+* Split Converters Plugin into separate external plugin
+* Split Filters Plugin into separate external
 
 
 ## Grails 3.2
