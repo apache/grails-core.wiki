@@ -1,8 +1,8 @@
 | Plugin            | Upgraded?     |  Notes                    |
 |-------------------|---------------|---------------------------|
-| spring-security-* | Yes            | 3.0.0.M1 and above |
-| audit-logging     | Yes            | 2.0.0-SNAPSHOT   |
-| build-test-data   | No            |                           |
+| spring-security-* | Yes           | 3.0.0.M1 and above |
+| audit-logging     | Yes           | 2.0.0-SNAPSHOT   |
+| build-test-data   | Yes           | 3.0.0 |
 | cache-headers     | Yes           | [Committed but not released](https://github.com/grails-plugins/grails-cache-headers/commit/6d5a41c486e5635650cf02eee84a6a559d10143f)                          |
 | code-coverage     | No            | Replaced by [Gradle plugin](https://github.com/stevesaliman/gradle-cobertura-plugin)|
 | codenarc          | No            | Replaced by [Gradle plugin](https://docs.gradle.org/current/userguide/codenarc_plugin.html)|
