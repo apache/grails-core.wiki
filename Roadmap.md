@@ -43,4 +43,3 @@ New feature planned include:
 
 * Hadoop YARN profile
 * GORM for HBase
-* GORM for Cassandra
