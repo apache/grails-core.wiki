@@ -1,6 +1,6 @@
 # Grails Roadmap
 
-## Grails 3.1
+## Grails 3.1 (Q1 2016)
 
 New feature planned include:
 
@@ -20,7 +20,7 @@ New feature planned include:
 * Split Filters Plugin into separate external
 
 
-## Grails 3.2
+## Grails 3.2 (Q2 2016)
 
 * REST Improvements
   * Removal of `org.json` and `GSon` to unify around `JsonBuilder` 
@@ -33,7 +33,7 @@ New feature planned include:
 * MongoDB 3.0 Async driver support
 * Lightweight GORM-SQL abstraction
 
-## Grails 3.3
+## Grails 3.3 (Q1 2016)
 
 * Non-blocking, lightweight, lower memory Netty profile
 * Support for controllers, REST, persistence and SPA from previous release
