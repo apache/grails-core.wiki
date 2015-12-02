@@ -33,7 +33,7 @@ New feature planned include:
 * MongoDB 3.0 Async driver support
 * Lightweight GORM-SQL abstraction
 
-## Grails 3.3 (Q1 2016)
+## Grails 3.3 (Q1 2017)
 
 * Non-blocking, lightweight, lower memory Netty profile
 * Support for controllers, REST, persistence and SPA from previous release
