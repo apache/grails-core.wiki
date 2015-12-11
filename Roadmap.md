@@ -11,6 +11,8 @@ New feature planned include:
 * REST Improvements
   * REST profile
   * JSON builder views
+  * Removal of 'Gson' dependency
+  * UrlMappings for members and collections 
 * AngularJS / SPA framework support
   * AngularJS profile
 * Hibernate 5 Support in GORM
@@ -23,9 +25,8 @@ New feature planned include:
 ## Grails 3.2 (Q2 2016)
 
 * REST Improvements
-  * Removal of `org.json` and `GSon` to unify around `JsonBuilder` 
+  * Removal of `GSon` to unify around `JsonBuilder` 
   * Namespaced marshallers
-  * UrlMappings for members and collections 
 * AngularJS Improvements
   * Angular Dynamic Scaffolding
 * GORM REST Client
