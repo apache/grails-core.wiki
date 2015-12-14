@@ -1,4 +1,4 @@
-# Building A Local Grails Installation
+# Building Grails Core
 
 The notes below are a cheat sheet to help a developer build and use an installation of Grails from source.  This is useful when making changes to Grails locally and to test out changes that others have made recently that have not yet been released.
 
@@ -36,7 +36,6 @@ The project workspace may now be used as a `GRAILS_HOME` in the same way that a 
 The "dev" there is just a label and could be just about anything.  The label may be used the same way that you might use a version number with `sdkman`.
 
     sdk use grails dev
-
 
 
 
