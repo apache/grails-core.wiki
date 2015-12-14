@@ -1,35 +1,33 @@
-# Building Grails Core
-
 The notes below are a cheat sheet to help a developer build and use an installation of Grails from source.  This is useful when making changes to Grails locally and to test out changes that others have made recently that have not yet been released.
 
 The paths and commands are written as would be appropriate on OS X or Linux.  Adjust accordingly if you are using Windows.
 
-## Clone The Repository
+### Clone The Repository
 
     cd ~/development
     git clone git@github.com:grails/grails-core.git
 
-## Build The Local Distribution
+### Build The Local Distribution
 
     cd ~/development/grails-core
     ./gradlew install
 
-### Ignore Doc Generation
+#### Ignore Doc Generation
 
 To speed up the build you may opt to exclude the generation of documentation.
 
     ./gradlew install -x groovydoc
 
-## Configure Environment
+### Configure Environment
 
-### Setting GRAILS_HOME
+#### Setting GRAILS_HOME
 
 The project workspace may now be used as a `GRAILS_HOME` in the same way that a downloaded distribution may be used.
 
     export GRAILS_HOME=~/development/grails-core
     export PATH=$GRAILS_HOME/bin:$PATH
 
-### Using [SdkMan](http://sdkman.io)
+#### Using [SdkMan](http://sdkman.io)
 
     sdk install grails dev ~/development/grails-core
 
