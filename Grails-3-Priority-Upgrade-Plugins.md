@@ -12,7 +12,7 @@
 | constraints       | No            |  To be replaced by core plugin                         |
 | export            | Yes           | Since 2.0.0-SNAPSHOT                          |
 | excel-export      | Yes           | Since 2.0.0-SNAPSHOT                          |
-| elastic search    | No            |                           |
+| elastic search    | Yes            |[Committed but not released](https://github.com/noamt/elasticsearch-grails-plugin/commit/46811ca516b87366660a226e197789d004836d1e)                           |
 | feeds    | Yes            |   Since 2.0.0-SNAPSHOT                        |
 | filter-pane    | No            |                           |
 | i18n-templates    | No            |                           |
