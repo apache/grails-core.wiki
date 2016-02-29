@@ -37,7 +37,7 @@ The "dev" there is just a label and could be just about anything.  The label may
 
 ### Branches
 
-Which branch you want to build will depend on which version of Grails you are trying to build.  In general, there are branches for each of the major development lines (`3.0.x`, `2.5.x`, `2.4.x`, etc...).  The `master` branch is always the latest development line.  At the time of this writing the `master` branch contains the latest Grails 3.1.x development code.
+Which branch you want to build will depend on which version of Grails you are trying to build.  In general, there are branches for each of the major development lines (`3.1.x`, `3.0.x`, `2.5.x`, `2.4.x`, etc...).  The `master` branch is always the latest development line.  At the time of this writing the `master` branch contains the latest Grails 3.2.x development code.
 
 *Be aware that building from development source means you may be accessing partially implemented features.*
 
