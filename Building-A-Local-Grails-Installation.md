@@ -16,7 +16,7 @@ The paths and commands are written as would be appropriate on OS X or Linux.  Ad
 
 To speed up the build you may opt to exclude the generation of documentation.
 
-    ./gradlew install -x groovydoc
+    ./gradlew install -x groovydoc -x javadoc
 
 ### Configure Environment
 
