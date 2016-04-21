@@ -20,7 +20,7 @@
 | jasper            | No            |                           |
 | jodatime          | Yes        | Since 2.0.0-SNAPSHOT |
 | oauth             | Yes           | [Pull Request Submitted](https://github.com/antony/grails-oauth-scribe/pull/48)              |
-| rabbitmq-native   | No            | Work in progress |
+| rabbitmq-native   | Yes            | 3.2.0 |
 | rendering         | Yes            | Since 2.0.0-SNAPSHOT                          |
 | routing           | No            |                           |
 | routing-jms       | No            |                           |
