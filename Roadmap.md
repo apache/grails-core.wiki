@@ -7,9 +7,9 @@
   * Angular Static Scaffolding
   * Angular Dynamic Scaffolding
 * GORM 6
-  * GORM REST Client
-  * Non-blocking GORM API
-  * MongoDB 3.0 Async driver support
+  * RxGORM (GORM for RxJava)
+  * RxGORM REST Client
+  * RxGORM for MongoDB 3.0 Rx driver support
   * GORM Multi Tenancy Support
 
 ## Grails 3.3 (Q2 2017)
