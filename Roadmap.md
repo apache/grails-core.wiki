@@ -8,9 +8,10 @@
   * Angular Dynamic Scaffolding
 * GORM 6
   * RxGORM (GORM for RxJava)
-  * RxGORM REST Client
+  * RxGORM for REST
   * RxGORM for MongoDB 3.0 Rx driver support
-  * GORM Multi Tenancy Support
+  * GORM Multiple Data Sources (all implementations)
+  * GORM Multi Tenancy
 
 ## Grails 3.3 (Q2 2017)
 
@@ -18,6 +19,7 @@
 * Support for controllers, REST, persistence and SPA from previous release
 * Postgres Async support
 * Lightweight GORM-SQL abstraction
+* New Testing API based on Traits
 
 ## Grails 3.4
 
