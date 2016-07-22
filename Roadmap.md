@@ -22,7 +22,7 @@ The general roadmap for 3.3, note that some of these features will be released e
 * Support for controllers, REST, persistence and Angular from previous release in the Netty profile
 * RxGORM for SQL (initial Postgres Async, RxJDBC support)
 * New Testing API based on Traits
-* GORM 6.1 - Useful GORM Services (TransactionService, TenantService, SessionService, ConnectionService), AST Transformations (`@WithTenant`, `@WithSession`, `@Transactional`) 
+* GORM 6.1 - Useful GORM Services (TransactionService, TenantService, SessionService, ConnectionService), AST Transformations (`@WithTenant`, `@WithSession`, `@Transactional`), Improvements to Mapping DSL 
 
 ## Grails 3.4
 
