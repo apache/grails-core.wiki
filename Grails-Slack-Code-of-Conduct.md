@@ -15,3 +15,5 @@ Members asked to stop any harassing behavior are expected to comply immediately.
 If a participant engages in harassing behavior, the admins may take any action they deem appropriate, including warning the offender or expulsion from the community.
 
 If you are being harassed, notice that someone else is being harassed, or have any other concerns, please contact an admin  immediately. 
+
+Based on a variation of http://confcodeofconduct.com
