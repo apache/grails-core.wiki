@@ -1,4 +1,4 @@
-Grails Slack Code of Conduct
+# Grails Slack Code of Conduct
 
 All members of the Grails Slack Community are required to agree with the following code of conduct. Admins will enforce this code. We expect cooperation from all participants to help ensure quality community discussion and support.
 
