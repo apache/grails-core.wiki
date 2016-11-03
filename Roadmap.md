@@ -4,7 +4,7 @@
 
 The general roadmap for 3.3, note that some of these features will be released earlier as plugins for all version of Grails 3.x:
 
-* AngularJS 2.0 Support
+* AngularJS 2.0 Static Scaffolding
 * Non-blocking, lightweight, lower memory Netty profile
 * Support for controllers, REST, persistence and Angular from previous release in the Netty profile
 * RxGORM for SQL (initial Postgres Async, RxJDBC support)
