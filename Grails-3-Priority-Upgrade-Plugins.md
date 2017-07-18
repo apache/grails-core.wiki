@@ -7,7 +7,7 @@
 | code-coverage     | No            | Replaced by [Gradle plugin](https://github.com/stevesaliman/gradle-cobertura-plugin)|
 | codenarc          | No            | Replaced by [Gradle plugin](https://docs.gradle.org/current/userguide/codenarc_plugin.html)|
 | cookie            | Yes           | Awaiting Release |
-| cookie-session    | No            |                           |
+| cookie-session    | Yes           | [Since 3.0.0](http://plugins.grails.org/plugin/benlucchesi/cookie-session)                       |
 | console           | Yes           | [Since 2.0.0](https://bintray.com/sheehan/grails-plugins/org.grails.plugins%3Aconsole/view)                           |
 | constraints       | No            |  To be replaced by core plugin                         |
 | export            | Yes           | Since 2.0.0-SNAPSHOT                          |
@@ -17,7 +17,7 @@
 | filter-pane    | No            |                           |
 | i18n-templates    | No            |                           |
 | jms               | yes            | 2.0.0.M1 |
-| jasper            | No            |                           |
+| jasper            | Yes            | 2.0.0.RC1                          |
 | jodatime          | Yes        | Since 2.0.0-SNAPSHOT |
 | oauth             | Yes           | [Pull Request Submitted](https://github.com/antony/grails-oauth-scribe/pull/48)              |
 | rabbitmq-native   | Yes            | 3.2.0 |
