@@ -1,18 +1,11 @@
 # Grails Roadmap
 
-## Grails 3.3 (Q2 2017)
+## Grails 4.0 (Q4 2018)
 
-The general roadmap for 3.3, note that some of these features will be released earlier as plugins for all version of Grails 3.x:
-
-* Spring Boot 1.5 Support
-* AngularJS 2.0 Static Scaffolding
-* New Testing API based on Traits
-* GORM 6.1 - Useful GORM Services (TransactionService, TenantService, SessionService, ConnectionService), AST Transformations (`@WithTenant`, `@WithSession`, `@Transactional`), Improvements to Mapping DSL
-* Type checking / CompileStatic support for GSPs
-
-## Grails 3.4
-
-* Non-blocking, lightweight, lower memory Netty profile
-* RxGORM for SQL (initial Postgres Async, RxJDBC support)
-* Spring 5
-* Java 8
+* Groovy 2.5
+* GORM 7.0 (Hibernate 5.2 minimum, Java 8 baseline)
+* Java 8 Baseline
+* Java 9 Support
+* Spring 5.0
+* Spring Boot 2.0
+* Non-blocking, lightweight, lower memory Netty profile (Project Particle)
