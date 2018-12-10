@@ -1,5 +1,12 @@
 # Projects
 
+
+## Grails Common Build
+
+https://github.com/grails/grails-common-build
+
+Some commits have been done to fix some Gradle 5 issues and documentation dependencies.
+
 ## GSP 
 https://github.com/grails/grails-gsp 
 
