@@ -61,7 +61,19 @@ List of outgoing issues https://github.com/grails/grails-views/milestone/15 (edi
 https://github.com/grails/gorm-mongodb
 
 Some progress has been made but tests were failing for me on Friday. 
-*GORM GraphQL*
+
+# Grails Async
+
+https://github.com/grails/grails-async/commits/master
+
+Progress has been made but there are still pending issues.
+
+List of tracks:
+
+https://github.com/grails/grails-async/milestone/1
+
+ 
+# GORM GraphQL
 
 https://github.com/grails/gorm-graphql
 
@@ -108,6 +120,13 @@ Upgrade documentation here:
 
 https://grails.github.io/grails-upgrade/latest/guide/index.html#upgradingTo4x
 
+## Grails Java 8
+
+These classes need to be moved to its respective projects. 
+
+https://github.com/grails-plugins/grails-java8
+
+There is a branch with some changes to fix some issues with JDK 11 https://github.com/grails-plugins/grails-java8/tree/java11
 
 # Testing with apps
 
