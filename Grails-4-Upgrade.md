@@ -8,6 +8,9 @@
 | [GORM Mongo DB](https://github.com/grails/gorm-mongodb) | [![Build Status](https://travis-ci.org/grails/gorm-mongodb.svg?branch=master)](https://travis-ci.org/grails/gorm-mongodb) | ✅  | ✅ | ❌ [Open Issues](https://github.com/grails/gorm-mongodb/milestone/5) | | 
 | [Grails Async](https://github.com/grails/grails-async/commits/master) | [![Build Status](https://travis-ci.org/grails/grails-async.svg?branch=master)](https://travis-ci.org/grails/grails-async) | ✅  | ✅ | ❌ [Open Issues](https://github.com/grails/grails-async/milestone/1) | | 
 | [GORM GraphQL](https://github.com/grails/gorm-graphql) | [![Build Status](https://travis-ci.org/grails/gorm-graphql.svg?branch=master)](https://travis-ci.org/grails/gorm-graphql) | ✅  | ✅ | ❌ [Open Issues](https://github.com/gorm-graphql/milestone/1) | | 
+| [GORM Neo4j](https://github.com/grails/gorm-neo4j) | [![Build Status](https://travis-ci.org/grails/gorm-neo4j.svg?branch=master)](https://travis-ci.org/grails/gorm-neo4j) | ✅  | ✅ | ❌ [Open Issues](https://github.com/gorm-graphql/milestone/1) | | 
+
+Progress has been made but there are still failures.
 
 
 # Projects
@@ -28,11 +31,7 @@ List of outgoing issues https://github.com/grails/grails-views/milestone/15 (edi
 
 
 
-## GORM Neo4j
 
-https://github.com/grails/gorm-neo4j
-
-Progress has been made but there are still failures.
 
 ## Geb Plugin
 
