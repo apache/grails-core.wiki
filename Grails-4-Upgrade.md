@@ -12,6 +12,7 @@
 | [Scaffolding](https://github.com/grails/scaffolding) | [![Build Status](https://travis-ci.org/grails/scaffolding.svg?branch=master)](https://travis-ci.org/grails/scaffolding) | ✅  | ❌  | ✅ | | 
 | [Grails Fields](https://github.com/grails-fields-plugin/grails-fields) | [![Build Status](https://travis-ci.org/grails-fields-plugin/grails-fields.svg?branch=master)](https://travis-ci.org/grails-fields-plugin/grails-fields) | ✅  | ✅  | ✅ | | 
 | [Grails Functional Tests](https://travis-ci.org/grails/grails3-functional-tests) | [![Build Status](https://travis-ci.org/grails/grails3-functional-tests.svg?branch=master)](https://travis-ci.org/grails/grails3-functional-tests) | ✅  | ✅  | ❌ [Open Issues](https://github.com/grails/grails3-functional-tests/milestone/1) | | 
+| [Grails Views](https://github.com/grails/grails-views) | [![Build Status](https://travis-ci.org/grails/grails-views.svg?branch=master)](https://travis-ci.org/grails/grails-views) | ✅  | ✅  | ❌ [Open Issues](https://github.com/grails/grails-views/milestone/15) | | 
 
 # Projects
 
@@ -20,14 +21,6 @@
 https://github.com/grails/grails-common-build
 
 Some commits have been done to fix some Gradle 5 issues and documentation dependencies.
-
-## Grails Views
-https://github.com/grails/grails-views
-
-Progress has been done but it is currently blocked by Mongo release.
-Branch with some progress apart from master: https://github.com/grails/grails-views/tree/gradle-5
-List of outgoing issues https://github.com/grails/grails-views/milestone/15 (edited)
-
 
 ## Geb Plugin
 
