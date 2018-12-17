@@ -5,6 +5,9 @@
 | [Grails Testing Support](https://github.com/grails/grails-testing-support) | [![Build Status](https://travis-ci.org/grails/grails-testing-support.svg?branch=master)](https://travis-ci.org/grails/grails-testing-support) | ✅  | ✅ | ✅ | | 
 | [Grails Data Mapping](https://github.com/grails/grails-data-mapping) | [![Build Status](https://travis-ci.org/grails/grails-data-mapping.svg?branch=master)](https://travis-ci.org/grails/grails-data-mapping) | ✅  | ✅ | ✅ | | 
 | [GORM Hibernate 5](https://github.com/grails/gorm-hibernate5) | [![Build Status](https://travis-ci.org/grails/gorm-hibernate5.svg?branch=master)](https://travis-ci.org/grails/gorm-hibernate5) | ✅  | ✅ | ✅ | | 
+| [GORM Mongo DB](https://github.com/grails/gorm-mongodb) | [![Build Status](https://travis-ci.org/grails/gorm-mongodb.svg?branch=master)](https://travis-ci.org/grails/gorm-mongodb) | ✅  | ✅ | ❌ [Open Issues](https://github.com/grails/gorm-mongodb/milestone/5) | | 
+| [Grails Async](https://github.com/grails/grails-async/commits/master) | [![Build Status](https://travis-ci.org/grails/grails-async.svg?branch=master)](https://travis-ci.org/grails/grails-async) | ✅  | ✅ | ❌ [Open Issues](https://github.com/grails/grails-async/milestone/1) | | 
+| [GORM GraphQL](https://github.com/grails/gorm-graphql) | [![Build Status](https://travis-ci.org/grails/gorm-graphql.svg?branch=master)](https://travis-ci.org/grails/gorm-graphql) | ✅  | ✅ | ❌ [Open Issues](https://github.com/gorm-graphql/milestone/1) | | 
 
 
 # Projects
@@ -16,9 +19,6 @@ https://github.com/grails/grails-common-build
 
 Some commits have been done to fix some Gradle 5 issues and documentation dependencies.
 
-
-
-
 ## Grails Views
 https://github.com/grails/grails-views
 
@@ -26,32 +26,7 @@ Progress has been done but it is currently blocked by Mongo release.
 Branch with some progress apart from master: https://github.com/grails/grails-views/tree/gradle-5
 List of outgoing issues https://github.com/grails/grails-views/milestone/15 (edited)
 
-# Grails Mongo
 
-https://github.com/grails/gorm-mongodb
-
-Some progress has been made but tests were failing for me on Friday. 
-
-# Grails Async
-
-https://github.com/grails/grails-async/commits/master
-
-Progress has been made but there are still pending issues.
-
-List of tracks:
-
-https://github.com/grails/grails-async/milestone/1
-
- 
-# GORM GraphQL
-
-https://github.com/grails/gorm-graphql
-
-Progress has been made but there are still pending issues.
-
-List of tracks:
-
-https://github.com/grails/gorm-graphql/milestone/1
 
 ## GORM Neo4j
 
