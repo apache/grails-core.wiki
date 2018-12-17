@@ -9,12 +9,11 @@
 | [Grails Async](https://github.com/grails/grails-async/commits/master) | [![Build Status](https://travis-ci.org/grails/grails-async.svg?branch=master)](https://travis-ci.org/grails/grails-async) | ✅  | ✅ | ❌ [Open Issues](https://github.com/grails/grails-async/milestone/1) | | 
 | [GORM GraphQL](https://github.com/grails/gorm-graphql) | [![Build Status](https://travis-ci.org/grails/gorm-graphql.svg?branch=master)](https://travis-ci.org/grails/gorm-graphql) | ✅  | ✅ | ❌ [Open Issues](https://github.com/gorm-graphql/milestone/1) | | 
 | [GORM Neo4j](https://github.com/grails/gorm-neo4j) | [![Build Status](https://travis-ci.org/grails/gorm-neo4j.svg?branch=master)](https://travis-ci.org/grails/gorm-neo4j) | ✅  | ✅ | ❌ [Open Issues](https://github.com/gorm-graphql/milestone/1) | | 
-
-Progress has been made but there are still failures.
-
+| [Scaffolding](https://github.com/grails/scaffolding) | [![Build Status](https://travis-ci.org/grails/scaffolding.svg?branch=master)](https://travis-ci.org/grails/scaffolding) | ✅  | ❌  | ✅ | | 
+| [Grails Fields](https://github.com/grails-fields-plugin/grails-fields) | [![Build Status](https://travis-ci.org/grails-fields-plugin/grails-fields.svg?branch=master)](https://travis-ci.org/grails-fields-plugin/grails-fields) | ✅  | ✅  | ✅ | | 
+| [Grails Functional Tests](https://travis-ci.org/grails/grails3-functional-tests) | [![Build Status](https://travis-ci.org/grails/grails3-functional-tests.svg?branch=master)](https://travis-ci.org/grails/grails3-functional-tests) | ✅  | ✅  | ❌ [Open Issues](https://github.com/grails/grails3-functional-tests/milestone/1) | | 
 
 # Projects
-
 
 ## Grails Common Build
 
@@ -30,33 +29,11 @@ Branch with some progress apart from master: https://github.com/grails/grails-vi
 List of outgoing issues https://github.com/grails/grails-views/milestone/15 (edited)
 
 
-
-
-
 ## Geb Plugin
 
 Plugin was upgraded to 2.2. The old geb feature which was 1.7 JDK compatible has been removed and replaced in different profiles to geb2 feature.
 
 https://github.com/grails3-plugins/geb
-
-## Scaffolding
-
-https://github.com/grails/scaffolding
-
-Gradle 5
-Passes on both JDK 8 and JDK 11 
-
-## Grails Functional Tests
-
-https://travis-ci.org/grails/grails3-functional-tests
-
-Progress has been made but it was blocked until we released GORM hibernate 5, testing support fields and scaffolding which are out. I believe @ilopmar is working today on it.
-
-## Grails Fields
-
-https://github.com/grails-fields-plugin/grails-fields
-
-Gradle 5, JDK 8 and 11. (edited)
 
 ## Upgrade Documentation
 
