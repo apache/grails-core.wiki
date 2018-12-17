@@ -1,9 +1,10 @@
 | Project                                                    | Build status | Gradle 5 | JDK 11 & JDK 8 | Open Issues | Comments |
 |-----------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|
+| [Grails Core](https://github.com/grails/grails-core) | [![Build Status](https://travis-ci.org/grails/grails-core.svg?branch=master)](https://travis-ci.org/grails/grails-core) | ✅  | ❌ | ❌ [Open Issues](https://github.com/grails/grails-core/milestone/208) | | 
 | [gsp-master](https://github.com/grails/grails-gsp)                                                | [![Build Status](https://travis-ci.org/grails/grails-gsp.svg?branch=master)](https://travis-ci.org/grails/grails-gsp) | ✅  | ✅ | ❌ [Open Issues](https://github.com/grails/grails-gsp/milestone/2) | I believe issue #37 is solved
-| [Grails Testing Support](https://github.com/grails/grails-testing-support) | [![Build Status](https://travis-ci.org/grails/grails-testing-supportp.svg?branch=master)](https://travis-ci.org/grails/grails-gsp)| ✅  | ✅ | ✅ | | 
-
-
+| [Grails Testing Support](https://github.com/grails/grails-testing-support) | [![Build Status](https://travis-ci.org/grails/grails-testing-support.svg?branch=master)](https://travis-ci.org/grails/grails-testing-support) | ✅  | ✅ | ✅ | | 
+| [Grails Data Mapping](https://github.com/grails/grails-data-mapping) | [![Build Status](https://travis-ci.org/grails/grails-data-mapping.svg?branch=master)](https://travis-ci.org/grails/grails-data-mapping) | ✅  | ✅ | ✅ | | 
+| [GORM Hibernate 5](https://github.com/grails/gorm-hibernate5) | [![Build Status](https://travis-ci.org/grails/gorm-hibernate5.svg?branch=master)](https://travis-ci.org/grails/gorm-hibernate5) | ✅  | ✅ | ✅ | | 
 
 
 # Projects
@@ -16,41 +17,7 @@ https://github.com/grails/grails-common-build
 Some commits have been done to fix some Gradle 5 issues and documentation dependencies.
 
 
-Passes on both JDK 8 and JDK 11
-Gradle 5
 
-List of outgoing issues https://github.com/grails/grails-testing-support/milestone/1
-
-## Grails Data Mapping
-
-https://github.com/grails/grails-data-mapping
-
-Passes on both JDK 8 and JDK 11
-Gradle 5
-
-List of outgoing issues https://github.com/grails/grails-testing-support/milestone/1 
-
-## GORM Hibernate 5
-
-https://github.com/grails/gorm-hibernate5
-
-Passes on both JDK 8 and JDK 11
-
-List of outgoing issues https://github.com/grails/gorm-hibernate5/milestone/4
-
-Weird thing is it fails for Gradle 5 which baffles me. (edited)
-
-## Grails Core
-
-https://github.com/grails/grails-core
-
-Passes on both JDK 8
-
-Gradle 5
-
-List of outgoing issues https://github.com/grails/grails-core/milestone/208
-
-There are some failing tests for JDK 11. (edited)
 
 ## Grails Views
 https://github.com/grails/grails-views
