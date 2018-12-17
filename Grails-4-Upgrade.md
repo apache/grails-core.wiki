@@ -1,6 +1,9 @@
-| Project                                                    | Build status | Gradle 5 | JDK 11 & JDK 8 | Open Issues                                                                                                            |
-|-----------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|
-| [gsp-master]()                                                | [![Build Status](https://travis-ci.org/grails/grails-gsp.svg?branch=master)](https://travis-ci.org/grails/grails-gsp) | ✅  | ✅ | ❌ [Open Issues](https://github.com/grails/grails-gsp/milestone/2)
+| Project                                                    | Build status | Gradle 5 | JDK 11 & JDK 8 | Open Issues | Comments |
+|-----------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|
+| [gsp-master](https://github.com/grails/grails-gsp)                                                | [![Build Status](https://travis-ci.org/grails/grails-gsp.svg?branch=master)](https://travis-ci.org/grails/grails-gsp) | ✅  | ✅ | ❌ [Open Issues](https://github.com/grails/grails-gsp/milestone/2) | I believe issue #37 is solved
+| [Grails Testing Support](https://github.com/grails/grails-testing-support) | [![Build Status](https://travis-ci.org/grails/grails-testing-supportp.svg?branch=master)](https://travis-ci.org/grails/grails-gsp)| ✅  | ✅ | ✅ | | 
+
+
 
 
 # Projects
@@ -12,18 +15,6 @@ https://github.com/grails/grails-common-build
 
 Some commits have been done to fix some Gradle 5 issues and documentation dependencies.
 
-## GSP 
-https://github.com/grails/grails-gsp 
-
-passes on JDK 8 and JDK 11
-Gradle 5
-we have a list of pending issues here: https://github.com/grails/grails-gsp/milestone/2
-
-I believe issue #37 is solved
-
-## Grails Testing Support
-
-https://github.com/grails/grails-testing-support
 
 Passes on both JDK 8 and JDK 11
 Gradle 5
