@@ -1,6 +1,6 @@
 # Grails Roadmap
 
-## Grails 4.0 (Q4 2018)
+## Grails 4.0 (Q1 2019)
 
 * Groovy 2.5
 * GORM 7.0 (Hibernate 5.2 minimum, Java 8 baseline)
