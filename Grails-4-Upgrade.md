@@ -11,7 +11,7 @@
 | [GORM Neo4j](https://github.com/grails/gorm-neo4j) | [![Build Status](https://travis-ci.org/grails/gorm-neo4j.svg?branch=master)](https://travis-ci.org/grails/gorm-neo4j) | ✅  | ✅ | ❌ [Open Issues](https://github.com/gorm-graphql/milestone/1) | | 
 | [Scaffolding](https://github.com/grails/scaffolding) | [![Build Status](https://travis-ci.org/grails/scaffolding.svg?branch=master)](https://travis-ci.org/grails/scaffolding) | ✅  | ✅  | ✅ | | 
 | [Grails Fields](https://github.com/grails-fields-plugin/grails-fields) | [![Build Status](https://travis-ci.org/grails-fields-plugin/grails-fields.svg?branch=master)](https://travis-ci.org/grails-fields-plugin/grails-fields) | ✅  | ✅  | ✅ | | 
-| [Grails Functional Tests](https://travis-ci.org/grails/grails3-functional-tests) | [![Build Status](https://travis-ci.org/grails/grails3-functional-tests.svg?branch=master)](https://travis-ci.org/grails/grails3-functional-tests) | ✅  | ✅  | ❌ [Open Issues](https://github.com/grails/grails3-functional-tests/milestone/1) | | 
+| [Grails Functional Tests](https://travis-ci.org/grails/grails3-functional-tests) | [![Build Status](https://travis-ci.org/grails/grails3-functional-tests.svg?branch=master)](https://travis-ci.org/grails/grails3-functional-tests) | ✅  | ✅  | ✅ | | 
 | [Grails Views](https://github.com/grails/grails-views) | [![Build Status](https://travis-ci.org/grails/grails-views.svg?branch=master)](https://travis-ci.org/grails/grails-views) | ❌  | ✅  | ❌ [Open Issues](https://github.com/grails/grails-views/milestone/15) | | 
 
 # Projects
