@@ -8,4 +8,3 @@
 * Java 9 Support
 * Spring 5.0
 * Spring Boot 2.0
-* Non-blocking, lightweight, lower memory Netty profile (Project Particle)
