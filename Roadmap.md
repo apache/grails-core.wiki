@@ -5,6 +5,6 @@
 * Groovy 2.5
 * GORM 7.0 (Hibernate 5.2 minimum, Java 8 baseline)
 * Java 8 Baseline
-* Java 9 Support
-* Spring 5.0
-* Spring Boot 2.0
+* Java 11 Support
+* Spring 5.1
+* Spring Boot 2.1
