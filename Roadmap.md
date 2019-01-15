@@ -8,3 +8,4 @@
 * Java 11 Support
 * Spring 5.1
 * Spring Boot 2.1
+* Micronaut Integration
