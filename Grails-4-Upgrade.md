@@ -46,7 +46,7 @@ There is a branch with some changes to fix some issues with JDK 11 https://githu
 
 ## Grails Guide Grails Testing Domain Class Constraints
 
-App starts and test pass in Gradle 5. There is a branch for Graisl 4.
+App starts and test pass in Gradle 5. There is a branch for Grails 4.
 
 https://github.com/grails-guides/grails-test-domain-class-constraints
 GitHub
