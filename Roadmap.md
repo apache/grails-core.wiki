@@ -15,7 +15,7 @@
 
 # Completed
 
-## Grails 4.0 (Relaesd July 2019)
+## Grails 4.0 (Released July 2019)
 
 * Groovy 2.5
 * GORM 7.0 (Hibernate 5.2 minimum, Java 8 baseline)
