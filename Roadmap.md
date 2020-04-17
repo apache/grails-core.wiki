@@ -17,5 +17,5 @@
 
 ## Grails 3.3.x 
 
-* Bugs and Improvements
+* Bug fixes and Improvements
 * Minor Dependency upgrades
