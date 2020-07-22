@@ -2,7 +2,7 @@
 
 | Grails | Spring-Boot | Gradle | Java (LTS) | Groovy | Development Status | Release | End Of Life |
 | ---    | ---         | ---    | ---        | ---    | ---                | ---     | ---         |
-| 4.1.x  | 2.2         | 5    | 8, 11      | 2.5.x  | In Development |  |  |
+| 4.1.x  | 2.3         | 6    | 8, 11+      | 3.0.x  | In Development |  |  |
 | 4.0.x  | 2.1         | 5    | 8, 11      | 2.5.x  | Active | Jul 2019 |  |
 | 3.3.x  | 1.5    | 3, 4   | 7, 8       | 2.4.x  | Maintenance | Jul 2017 | TBD |
 | 3.2.x  | 1.4    | 3  | 7, 8       |    | Inactive | Sep 2016 | Jan 2020 |
