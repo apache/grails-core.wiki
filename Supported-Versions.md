@@ -16,8 +16,8 @@
 * Maintenance - Pull requests may be considered for critical security fixes.
 * Inactive/End Of Life(EOL) - Encourage users to update to an active or maintained version instead applying fixes.
 
-[1] Grails 3.x is based on Spring boot 1.x which was [End Of Life in Aug 2019](https://spring.io/blog/2018/07/30/spring-boot-1-x-eol-aug-1st-2019). This means security and other issues may not be able to be addressed.
-[2] https://spring.io/blog/2019/12/10/spring-boot-2-1-x-eol-november-1st-2020
+- [1] Grails 3.x is based on Spring boot 1.x which was [End Of Life in Aug 2019](https://spring.io/blog/2018/07/30/spring-boot-1-x-eol-aug-1st-2019). This means security and other issues may not be able to be addressed.
+- [2] https://spring.io/blog/2019/12/10/spring-boot-2-1-x-eol-november-1st-2020
 
 ## OCI Support
 
