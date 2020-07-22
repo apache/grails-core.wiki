@@ -9,7 +9,7 @@
 | 3.1.x  | 1.3    | 3   | 7, 8       |   | EOL | Jan 2016 | Jul 2019 |
 | 3.0.x  | 1.2    | 3   | 7, 8       |   | EOL | Mar 2015 | |
 | 2.5.x  | n/a   | n/a  | 7, 8       |   | EOL |  | |
-| 1.x.x  | n/a   | n/a  | 5,6     |   | EOL | | |
+| 1.x.x  | n/a   | n/a  | 5, 6     |   | EOL | | |
 
 * In Development - Current development efforts being put towards branch.
 * Active - New features and pull requests may be added.
