@@ -51,7 +51,7 @@
 + Recently released Micronaut 2.0 which included updates for Groovy 3
   + Will be able to be used with Grails 4.1
 
-=== Discussion: Meeting Time and Cadence
+### Discussion: Meeting Time and Cadence
 
 + Group agreed that most weeks Thursday at 8a CT is a good time to meet
   + Not everyone is expected to attend every discussion
