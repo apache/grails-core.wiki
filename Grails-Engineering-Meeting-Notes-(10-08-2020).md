@@ -20,7 +20,6 @@
   + **James Kleeh**: It is likely that at the time the library was written the Java GraphQL library didn't support this feature
 
 **David**
-=== David
 + Working on issues for 4.0.5 release
 + Updated asset pipeline last week for security and cleanup
 + Wants to start looking at CSRF Token being a default and wants to get that in before 4.1
