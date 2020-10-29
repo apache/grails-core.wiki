@@ -40,7 +40,7 @@
 + https://github.com/grails/grails-core/pull/10922
 + **Ivan**: This was a breaking change I submitted about 2 years ago.  If you open the issue you see that the search endpoint is not the right one.  Fixing that will break anything that was using the old search endpoint
 + **James**: If we are going to merge this in we will need to add some documentation explaining the change
-+ **Puneet**: I think this might be more complicated with Groovy 3
++ **Puneet**: I think this might have been fixed in Groovy 3 or become more complicated but we need to test.
 + **Puneet**: Can you take a look at this with latest Grails 4 release and see if it is still a problem and update the docs?
 + **Ivan**: Yes, I can
 
