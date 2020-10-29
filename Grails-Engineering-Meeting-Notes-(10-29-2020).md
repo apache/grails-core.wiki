@@ -33,7 +33,7 @@
 + **Puneet**: When you have a custom method interceptor in Grails code, it doesn't work correctly with Micronaut because it doesn't pass the classloader
 + **Puneet**: I submitted a PR to Micronaut for this fix
 + **James**: I saw it but haven't reviewed yet
-+ **Puneet**: Once that is fixed in Micronaut we'll be able to fix this in Grails 4
++ **Puneet**: Once that is fixed in Micronaut we'll be able to fix this in Grails 4.1
 
 ### Collection url mapping inside a group
 
