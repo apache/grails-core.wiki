@@ -16,9 +16,9 @@
 
 #### Puneet
 + Released an updated Grails Views
-+ Fixing issues in Grails Core for 4.0.6 and updating Spring and Micronaut versions
-  + Made some changes to exclude transitive dependencies
-+ Going to do a 4.1.0 M3 or RC release this week
++ Fixing issues in Grails Core for 4.0.6 alongside updating Spring and Micronaut versions for the Grails 4.1.0
+  + Made some changes to the Grails Core to exclude transitive dependencies from Micronaut Spring 
++ Going to do a 4.1.0 M3 or RC release later next week
   + We are still using Spock M3 and that might be a reason to keep it on a milestone version
   + **Bobby**: I'm not that worried about the Spock M3 but it has been a while since we have released a milestone and that might be a reason to release another milestone
 + There is an issue with Spring Loader that I want to discuss with David when he is available
