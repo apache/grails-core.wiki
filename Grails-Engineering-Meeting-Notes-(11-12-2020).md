@@ -26,7 +26,7 @@
   + One solution would be only using the regex if `_gsp_file` is actually in the string
   + **Alvaro*: You can try to ask Graeme about this
   + I will try to time-box working on this as I don't see where it is actually used
-+ Next week will bre reviewing GraphQL PR from Jason Hardwig
++ Next week will bre reviewing GraphQL PR from James Hardwick
 
 ### Transfer of Spring Security REST Plugin
 + **Alvaro**: Spring Security REST Plugin has had a few issues in the last few months and deserves more attention than I can give it
