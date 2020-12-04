@@ -24,7 +24,7 @@
   + We know the fix for Grails and will be updating 4.1, 4.0, and 3.3 to patch it
     + The fix requires Java 7, so Grails 3.3 should be able to be updated without issue but there might be complications in the Travis build
 + Joint validation has been set up for Groovy 2.5.x on Grails
-  + `groovy.ui.Console` class has been changed in Groovy 2.5.14 and is a breaking change but I think it is safe to update it in Grails 4.0.6 as most users will not be using it
+  + `groovy.ui.Console` class has been changed in Groovy 2.5.14 and is a breaking change but I think it is safe to update it in Grails 4.0.6 as most users will not be directly using it in their application or plugin so the impact is very less.
 + Worked on bug fixes for testing support, Grails Core, and Micronaut Spring Configuration
 + Grails 4.0.6 needs an updated Micronaut Spring, but Micronaut Spring depends on a newer version of Spring than is supported in 4.0.x
   + **Ivan**: We can do a patch release to an earlier release of Micronaut Spring that uses the appropriate version of Spring
