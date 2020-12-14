@@ -40,6 +40,8 @@
 + Minor release - Every 6 weeks
 + Patch release - Every 3 weeks or sooner as needed
 
+Discussion:
+
 + **Puneet**: We are planning to try out a 6 week release cadence for minor releases for Grails
 + **James**: Should a cadence be set for major or patch releases?
 + **Puneet**: We would expect a major release every year.  There is no cadence now for patch release
@@ -53,6 +55,8 @@
 ### Grails "End of Life" schedule for 2021
 
 **Decision**: All Grails releases before Grails 4 will be EOL at the end of Q1 of 2021
+
+Discussion:
 
 + **Jason**: What we would like to propose is: scheduling EOL for Grails 3.0, 3.1, and 3.2 at the end of Q1 of 2021 and EOL for Grails 2 at the end of Q2 2021.  The public page would need to be updated with what we decide here.
 + **Puneet**: Should be set a date for Grails 3.3 now?
