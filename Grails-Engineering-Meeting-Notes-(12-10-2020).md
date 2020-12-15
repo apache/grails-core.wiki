@@ -27,7 +27,7 @@
 
 #### Bobby
 + Worked a bit on Grails Spring Security plugin trying to get it to 5.4 the plugin currently uses 5.1
-  + **Puneet**: Can you also try this with 4.1 milestone?
+  + **Puneet**: Can you also test this with Grails 4.1.0 milestone?
 
 ### Transition to GitHub Actions
 + **Puneet**: I have started migrating GORM for Hibernate to GitHub Actions
