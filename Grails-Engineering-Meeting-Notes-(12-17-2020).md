@@ -12,7 +12,6 @@
 + Security CVE Update
 + Adoption of semantic versioning
 + Updates to Grails EOL schedule for 2021
-+ Grails release cadence
 + Open Discussion
 
 ### Current Development Activities
