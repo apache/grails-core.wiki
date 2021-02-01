@@ -1,6 +1,6 @@
 # Grails Roadmap
 
-## Grails 4.1.x *in development
+## Grails 5.0.x *in development
 
 * JDK 14+
 * Groovy 3.0.x
