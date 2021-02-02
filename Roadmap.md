@@ -6,14 +6,14 @@
 * Groovy 3.0.x
 * Micronaut 2.x
 * Gradle 6.x
-* Spring Boot 2.3+
+* Spring Boot 2.4+
 
 ## Grails 4.0.x *active*
 
-* Groovy 2.5.11
+* Groovy 2.5.14
 * Micronaut 1.3.4
-* Spring Boot 2.2.6
-* Spring 5.2.5
+* Spring Boot 2.2.x
+* Spring 5.2.x
 
 ## Grails 3.3.x 
 
