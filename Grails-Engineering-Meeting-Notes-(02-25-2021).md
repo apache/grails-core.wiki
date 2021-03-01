@@ -11,6 +11,8 @@
 + Migration of existing Grails Plugins artifacts
 + Publish new artifacts
 + Open Discussion
++ Appreciations
++ Plan next week
 
 ### Migration of existing Grails Plugins artifacts
 
