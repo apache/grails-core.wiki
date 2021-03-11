@@ -67,3 +67,17 @@ Grails Plugins Collective (npc)
 | feeds                                  |               |
 | grails-excel-import                    |               |
 | grails-cascade-validation              |               |
+
+
+Grails3 Plugins (grails3-plugins)
+| Name                          | Maven Central | Github Action
+| :---                          | :-:           | :-:
+| scaffolding                   |               |
+| geb                           |               |
+| cache                         |               |
+| fields                        |               |
+| quartz                        |               |
+| cache-ehcache                 |               |
+| mail                          |               |
+| ajax-tags                     |               |
+| grails-micronaut-http-client  |               |
