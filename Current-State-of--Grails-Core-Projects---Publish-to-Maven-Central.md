@@ -1,0 +1,22 @@
+| Name                     | Maven Central | Github Action 
+| :---                     | :-:           | :-:           
+| grails-core              | ✅            | ✅ 
+| grails-data-mapping      | ✅            | ✅ 
+| gorm-neo4j               | ✅            | ✅ 
+| gorm-hibernate5          | ✅            | ✅ 
+| gorm-mongodb             | ✅            | ✅ 
+| grails-gsp               | ✅            | ✅ 
+| grails-common-build      | ✅            | 🔳 
+| grails3-functional-tests | 🔳            | ✅ 
+| grails-views             | 🔳            | ✅   
+| gorm-graphql             | 🔳            | 🔳 
+| grails-testing-support   | 🔳            | ✅ 
+| grails-maven             | 🔳            | 🔳 
+| grails-async             | 🔳            | 🔳 
+| grails-wrapper           | 🔳            | 🔳 
+| scaffolding              | 🔳            | 🔳 
+| grails-upgrade           | N/A           | 🔳
+| gorm-redis               | 🔳            | 🔳 
+| gorm-hibernate4          | 🔳            | 🔳 
+| gorm-rest-client         | 🔳            | 🔳 
+| gorm-cassandra           | 🔳            | 🔳 
