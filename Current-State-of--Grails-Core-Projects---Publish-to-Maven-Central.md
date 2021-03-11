@@ -10,7 +10,7 @@
 | grails3-functional-tests | 🔳            | ✅ 
 | grails-views             | 🔳            | ✅   
 | gorm-graphql             | 🔳            | 🔳 
-| grails-testing-support   | 🔳            | ✅ 
+| grails-testing-support   | ✅            | ✅ 
 | grails-maven             | 🔳            | 🔳 
 | grails-async             | 🔳            | 🔳 
 | grails-wrapper           | 🔳            | 🔳 
