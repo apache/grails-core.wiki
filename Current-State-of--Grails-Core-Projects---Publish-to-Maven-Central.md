@@ -8,7 +8,7 @@
 | grails-gsp               | ✅            | ✅ 
 | grails-common-build      | ✅            | 🔳 
 | grails3-functional-tests | 🔳            | ✅ 
-| grails-views             | 🔳            | ✅   
+| grails-views             | ✅            | ✅   
 | gorm-graphql             | 🔳            | 🔳 
 | grails-testing-support   | ✅            | ✅ 
 | grails-maven             | 🔳            | 🔳 
