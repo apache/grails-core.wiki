@@ -3,9 +3,9 @@
 ## Attendees
 
 + Puneet Behl
-+ Jason Schindler
 + James Kleeh
 + Zachary Klein
++ Jason Schindler
 
 ## Agenda
 
