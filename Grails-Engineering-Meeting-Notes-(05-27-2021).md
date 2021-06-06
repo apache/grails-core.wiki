@@ -15,7 +15,7 @@
 
 ### Puneet
 + Working on getting Grails 5 RC1 finalized
-  + Updating Spring to 5.3.7 and Spring boot to 2.3.4
+  + Updating Spring to 5.3.7 and Spring boot to 2.5.0
   + Build projects seem to be building correctly
   + Doing some tests locally to verify
 + Would like to try Grails with Java 16
