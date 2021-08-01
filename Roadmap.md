@@ -1,12 +1,14 @@
 # Grails Roadmap
 
+
 ## Grails 5.0.x *in development
 
 * JDK 14+
 * Groovy 3.0.x
 * Micronaut 2.x
 * Gradle 6.x
-* Spring Boot 2.4+
+* Spring Boot 2.5+
+* Spring 5.3.*
 
 ## Grails 4.0.x *active*
 
