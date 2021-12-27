@@ -4,6 +4,7 @@ If you have a topic you would like to discuss with the Core Grails Team, please 
 
 ## Meeting Notes
 
++ [November 4th, 2021](Grails-Engineering-Meeting-Notes-(11-04-2021))
 + [October 21st, 2021](Grails-Engineering-Meeting-Notes-(10-21-2021))
 + [October 14th, 2021](Grails-Engineering-Meeting-Notes-(10-14-2021))
 + [September 30th, 2021](Grails-Engineering-Meeting-Notes-(09-30-2021))
